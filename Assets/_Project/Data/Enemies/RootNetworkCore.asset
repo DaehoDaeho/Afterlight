@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b0415ff7b0b5154e95b6002738b5390, type: 3}
+  m_Name: RootNetworkCore
+  m_EditorClassIdentifier: Afterlight.Combat::Afterlight.Combat.EnemyDefinition
+  _kind: 6
+  _animationFrames:
+  - {fileID: -5789068618502161512, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: 3896647166109263199, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: 742259674485398857, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: -9005194952866266091, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: -4840928059458850665, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: 2057441135867201447, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: 8589129642487255255, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: 3805212057020807216, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  - {fileID: -3814035724123771470, guid: 019ec2d8876927148a8ef36157390366, type: 2}
+  _visualScale: {x: 3, y: 3}
+  _maximumHealth: 4800
+  _moveSpeed: 0.75
+  _contactDamage: 18
+  _experience: 100
+  _preferredMinimumRange: 5
+  _preferredMaximumRange: 7
+  _shotInterval: 1.8
+  _shotDamage: 10
+  _supportInterval: 4
+  _supportRadius: 3.5
+  _supportDuration: 2.5
+  _supportSpeedBonus: 0.18
+  _supportDamageBonus: 0.15
+  _replicationInterval: 6
+  _replicationCount: 3
+  _maximumReplications: 2
+  _replicationDefinition: {fileID: 11400000, guid: f155750400d132d4c947ebb00c5e664a, type: 2}

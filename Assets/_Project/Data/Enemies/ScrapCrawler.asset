@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b0415ff7b0b5154e95b6002738b5390, type: 3}
+  m_Name: ScrapCrawler
+  m_EditorClassIdentifier: Afterlight.Combat::Afterlight.Combat.EnemyDefinition
+  _kind: 0
+  _animationFrames:
+  - {fileID: -4739880124902509456, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: -7061317237945728193, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: -5477406113544122091, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: 7301704600339183864, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: -8993413906983492270, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: -2171758612993779789, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: -7912190730095803065, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: 4308434262271465461, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  - {fileID: 6637846326933783794, guid: 39edb4ca7f2f37b4098993de8fe2af95, type: 2}
+  _visualScale: {x: 1, y: 1}
+  _maximumHealth: 10
+  _moveSpeed: 1.5
+  _contactDamage: 6
+  _experience: 1
+  _preferredMinimumRange: 5
+  _preferredMaximumRange: 7
+  _shotInterval: 1.8
+  _shotDamage: 10
+  _supportInterval: 4
+  _supportRadius: 3.5
+  _supportDuration: 2.5
+  _supportSpeedBonus: 0.18
+  _supportDamageBonus: 0.15
+  _replicationInterval: 6
+  _replicationCount: 3
+  _maximumReplications: 2
+  _replicationDefinition: {fileID: 0}

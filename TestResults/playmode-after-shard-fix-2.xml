@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="18" result="Passed" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.1512797">
+  <test-suite type="TestSuite" id="1028" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.151280" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="Afterlight.Tests.PlayMode.dll" fullname="C:/SampleProject/Afterlight/Library/ScriptAssemblies/Afterlight.Tests.PlayMode.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.140926" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="2700" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1022" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.140110" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="Afterlight.Tests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.139626" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1024" name="PlayMode" fullname="Afterlight.Tests.PlayMode" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:31Z" duration="35.139104" total="18" passed="18" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="RuntimeSmokeTests" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:35:23Z" duration="27.195082" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1010" name="BossCanSpawnAndBeDefeatedForVictory" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.BossCanSpawnAndBeDefeatedForVictory" methodname="BossCanSpawnAndBeDefeatedForVictory" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="984629641" result="Passed" start-time="2026-08-29 19:34:56Z" end-time="2026-08-29 19:34:57Z" duration="1.010829" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[AFTERLIGHT_DEVICE_DIAGNOSTICS_SAVED: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\Diagnostics\device-2026-08-29T19-34-56.8876260Z.json
+]]></output>
+              </test-case>
+              <test-case id="1012" name="BossDevelopmentPreset_AppliesBuildAndMovesBothTimelines" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.BossDevelopmentPreset_AppliesBuildAndMovesBothTimelines" methodname="BossDevelopmentPreset_AppliesBuildAndMovesBothTimelines" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="941371015" result="Passed" start-time="2026-08-29 19:34:57Z" end-time="2026-08-29 19:34:57Z" duration="0.426558" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" methodname="DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1326889099" result="Passed" start-time="2026-08-29 19:34:57Z" end-time="2026-08-29 19:34:59Z" duration="1.749383" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="EightMinuteSoak_CoversWavesAndStaysWithinPoolBudgets" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.EightMinuteSoak_CoversWavesAndStaysWithinPoolBudgets" methodname="EightMinuteSoak_CoversWavesAndStaysWithinPoolBudgets" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1058131887" result="Passed" start-time="2026-08-29 19:34:59Z" end-time="2026-08-29 19:35:11Z" duration="11.930457" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="Timeout" value="60000" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[AFTERLIGHT_SOAK_METRICS: elapsed=781.0s, frames=674, avgFrameMs=17.08, maxFrameMs=292.41, peakEnemies=75, peakProjectiles=1, peakEnemyProjectiles=3, createdPools=[enemy:160/420,playerShot:48/256,enemyShot:32/120,xp:80/240,mine:8/16], monoGrowthMB=64.68
+]]></output>
+              </test-case>
+              <test-case id="1006" name="ExperienceGain_OpensLevelUpUgui" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.ExperienceGain_OpensLevelUpUgui" methodname="ExperienceGain_OpensLevelUpUgui" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="568049784" result="Passed" start-time="2026-08-29 19:35:11Z" end-time="2026-08-29 19:35:12Z" duration="0.439758" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="ExperiencePool_ConsolidatesWithoutLosingValueAndKeepsNewDropVisible" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.ExperiencePool_ConsolidatesWithoutLosingValueAndKeepsNewDropVisible" methodname="ExperiencePool_ConsolidatesWithoutLosingValueAndKeepsNewDropVisible" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="195877410" result="Passed" start-time="2026-08-29 19:35:12Z" end-time="2026-08-29 19:35:12Z" duration="0.435659" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="Gameplay_SpawnsEnemiesAndPulseNeedleDamagesThem" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.Gameplay_SpawnsEnemiesAndPulseNeedleDamagesThem" methodname="Gameplay_SpawnsEnemiesAndPulseNeedleDamagesThem" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1275825797" result="Passed" start-time="2026-08-29 19:35:12Z" end-time="2026-08-29 19:35:17Z" duration="5.438412" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="HealthPickup_RestoresHealthAndPlaysItsAssignedEffect" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.HealthPickup_RestoresHealthAndPlaysItsAssignedEffect" methodname="HealthPickup_RestoresHealthAndPlaysItsAssignedEffect" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="827183851" result="Passed" start-time="2026-08-29 19:35:17Z" end-time="2026-08-29 19:35:19Z" duration="1.112941" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1008" name="LevelUpModal_BlocksPauseOverlayAndKeepsGameplayStopped" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.LevelUpModal_BlocksPauseOverlayAndKeepsGameplayStopped" methodname="LevelUpModal_BlocksPauseOverlayAndKeepsGameplayStopped" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1218908640" result="Passed" start-time="2026-08-29 19:35:19Z" end-time="2026-08-29 19:35:19Z" duration="0.455896" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="MainMenu_BootsWithNavigationPersistenceAndMetaUi" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.MainMenu_BootsWithNavigationPersistenceAndMetaUi" methodname="MainMenu_BootsWithNavigationPersistenceAndMetaUi" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1749203717" result="Passed" start-time="2026-08-29 19:35:19Z" end-time="2026-08-29 19:35:20Z" duration="1.099206" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1005" name="MineExplosionFeedback_EmitsFlashSparksAndShockwave" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.MineExplosionFeedback_EmitsFlashSparksAndShockwave" methodname="MineExplosionFeedback_EmitsFlashSparksAndShockwave" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="185349042" result="Passed" start-time="2026-08-29 19:35:20Z" end-time="2026-08-29 19:35:21Z" duration="0.482186" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1013" name="OrbitUnlock_ActivatesBladeAndCannotBeAppliedTwice" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.OrbitUnlock_ActivatesBladeAndCannotBeAppliedTwice" methodname="OrbitUnlock_ActivatesBladeAndCannotBeAppliedTwice" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1753077551" result="Passed" start-time="2026-08-29 19:35:21Z" end-time="2026-08-29 19:35:21Z" duration="0.443066" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="PlayerDeathFinishesRunAsDefeat" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.PlayerDeathFinishesRunAsDefeat" methodname="PlayerDeathFinishesRunAsDefeat" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="120632655" result="Passed" start-time="2026-08-29 19:35:21Z" end-time="2026-08-29 19:35:21Z" duration="0.439892" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[AFTERLIGHT_DEVICE_DIAGNOSTICS_SAVED: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\Diagnostics\device-2026-08-29T19-35-21.6641430Z.json
+]]></output>
+              </test-case>
+              <test-case id="1014" name="SceneTransition_StopsPersistentTransientAudioAndChangesMusic" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.SceneTransition_StopsPersistentTransientAudioAndChangesMusic" methodname="SceneTransition_StopsPersistentTransientAudioAndChangesMusic" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1910118949" result="Passed" start-time="2026-08-29 19:35:21Z" end-time="2026-08-29 19:35:23Z" duration="1.208804" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1009" name="TutorialUgui_AdvancesFourStepsAndResumesRun" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.TutorialUgui_AdvancesFourStepsAndResumesRun" methodname="TutorialUgui_AdvancesFourStepsAndResumesRun" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="708400336" result="Passed" start-time="2026-08-29 19:35:23Z" end-time="2026-08-29 19:35:23Z" duration="0.502548" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1017" name="VisualPlaytestCaptureTests" fullname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests" classname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-29 19:35:23Z" end-time="2026-08-29 19:35:31Z" duration="7.942336" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="Gameplay_PrimaryStates_RenderForPortraitReview" fullname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests.Gameplay_PrimaryStates_RenderForPortraitReview" methodname="Gameplay_PrimaryStates_RenderForPortraitReview" classname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests" runstate="Runnable" seed="103319653" result="Passed" start-time="2026-08-29 19:35:23Z" end-time="2026-08-29 19:35:29Z" duration="5.627913" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[AFTERLIGHT_LARGE_UI: PlayerHitOverlay, area=307200, color=RGBA(0.000, 0.000, 0.000, 0.000)
+AFTERLIGHT_LARGE_UI: MovementInputZone, area=307200, color=RGBA(0.000, 0.000, 0.000, 0.001)
+AFTERLIGHT_LARGE_SPRITE: EnvironmentFloor, viewportArea=11.09, bounds=(50.00, 50.00, 0.20), sprite=CosmicLilac_Floor
+AFTERLIGHT_DEVICE_DIAGNOSTICS_SAVED: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\Diagnostics\device-2026-08-29T19-35-26.6570218Z.json
+]]></output>
+              </test-case>
+              <test-case id="1018" name="MainMenu_AllPrimaryPanels_RenderForPortraitReview" fullname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests.MainMenu_AllPrimaryPanels_RenderForPortraitReview" methodname="MainMenu_AllPrimaryPanels_RenderForPortraitReview" classname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests" runstate="Runnable" seed="1245605109" result="Passed" start-time="2026-08-29 19:35:29Z" end-time="2026-08-29 19:35:29Z" duration="0.445971" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="TallAndroidAspect_PrimaryLayoutsPassAudit" fullname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests.TallAndroidAspect_PrimaryLayoutsPassAudit" methodname="TallAndroidAspect_PrimaryLayoutsPassAudit" classname="Afterlight.Tests.PlayMode.VisualPlaytestCaptureTests" runstate="Runnable" seed="355696525" result="Passed" start-time="2026-08-29 19:35:29Z" end-time="2026-08-29 19:35:31Z" duration="1.853269" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

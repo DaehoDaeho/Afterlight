@@ -1,0 +1,8 @@
+{
+  "name": "Afterlight.Tests.EditMode",
+  "rootNamespace": "Afterlight.Tests",
+  "references": ["Afterlight.Core", "Afterlight.Gameplay", "Afterlight.Combat", "Afterlight.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

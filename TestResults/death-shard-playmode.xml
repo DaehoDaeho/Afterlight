@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.3571101">
+  <test-suite type="TestSuite" id="1028" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.357110" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1021" name="Afterlight.Tests.PlayMode.dll" fullname="C:/SampleProject/Afterlight/Library/ScriptAssemblies/Afterlight.Tests.PlayMode.dll" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.346254" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="14556" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1022" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.344183" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1023" name="Tests" fullname="Afterlight.Tests" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.342911" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1024" name="PlayMode" fullname="Afterlight.Tests.PlayMode" runstate="Runnable" testcasecount="18" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.340996" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="RuntimeSmokeTests" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:37Z" duration="2.338073" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1004" name="DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" fullname="Afterlight.Tests.PlayMode.RuntimeSmokeTests.DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" methodname="DeathShardUnlock_EnemyDeathLaunchesExactlyThreeShards" classname="Afterlight.Tests.PlayMode.RuntimeSmokeTests" runstate="Runnable" seed="1413955892" result="Passed" start-time="2026-08-29 19:32:34Z" end-time="2026-08-29 19:32:36Z" duration="2.315110" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

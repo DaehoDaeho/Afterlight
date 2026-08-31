@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b0415ff7b0b5154e95b6002738b5390, type: 3}
+  m_Name: ShieldHusk
+  m_EditorClassIdentifier: Afterlight.Combat::Afterlight.Combat.EnemyDefinition
+  _kind: 2
+  _animationFrames:
+  - {fileID: 6501017049223366633, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -3178887909820449707, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -2771101423792173007, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: 733565868673358734, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -5859798755248793356, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -1137901338107021136, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -3967250145756159475, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: 3780602127362825878, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  - {fileID: -3765428001425334716, guid: 55d83987e9ae6ec449357723085ca8be, type: 2}
+  _maximumHealth: 55
+  _moveSpeed: 1.05
+  _contactDamage: 12
+  _experience: 3
+  _preferredMinimumRange: 5
+  _preferredMaximumRange: 7
+  _shotInterval: 1.8
+  _shotDamage: 10
+  _supportInterval: 4
+  _supportRadius: 3.5
+  _supportDuration: 2.5
+  _supportSpeedBonus: 0.18
+  _supportDamageBonus: 0.15
+  _replicationInterval: 6
+  _replicationCount: 3
+  _maximumReplications: 2
+  _replicationDefinition: {fileID: 0}

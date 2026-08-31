@@ -1,0 +1,8 @@
+{
+  "name": "Afterlight.Tests.PlayMode",
+  "rootNamespace": "Afterlight.Tests.PlayMode",
+  "references": ["Afterlight.Core", "Afterlight.Gameplay", "Afterlight.Combat", "Afterlight.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "includePlatforms": [],
+  "autoReferenced": false
+}

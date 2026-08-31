@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b0415ff7b0b5154e95b6002738b5390, type: 3}
+  m_Name: SparkSpitter
+  m_EditorClassIdentifier: Afterlight.Combat::Afterlight.Combat.EnemyDefinition
+  _kind: 3
+  _animationFrames:
+  - {fileID: -7910423988954704913, guid: b97511d434397c74ba63872278cf3345, type: 2}
+  - {fileID: 2475033115681556951, guid: b97511d434397c74ba63872278cf3345, type: 2}
+  - {fileID: 5359367790127297364, guid: b97511d434397c74ba63872278cf3345, type: 2}
+  - {fileID: -5985507744991394394, guid: b97511d434397c74ba63872278cf3345, type: 2}
+  _maximumHealth: 30
+  _moveSpeed: 1.2
+  _contactDamage: 6
+  _experience: 2
+  _preferredMinimumRange: 5
+  _preferredMaximumRange: 7
+  _shotInterval: 1.8
+  _shotDamage: 10
+  _supportInterval: 4
+  _supportRadius: 3.5
+  _supportDuration: 2.5
+  _supportSpeedBonus: 0.18
+  _supportDamageBonus: 0.15
+  _replicationInterval: 6
+  _replicationCount: 3
+  _maximumReplications: 2
+  _replicationDefinition: {fileID: 0}

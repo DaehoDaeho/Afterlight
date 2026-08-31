@@ -1,0 +1,6 @@
+{
+  "name": "Afterlight.Gameplay",
+  "rootNamespace": "Afterlight.Gameplay",
+  "references": ["Afterlight.Core", "Afterlight.Combat", "Unity.InputSystem"],
+  "autoReferenced": true
+}

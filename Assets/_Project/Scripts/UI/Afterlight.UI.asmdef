@@ -1,0 +1,6 @@
+{
+  "name": "Afterlight.UI",
+  "rootNamespace": "Afterlight.UI",
+  "references": ["Afterlight.Core", "Afterlight.Gameplay", "Afterlight.Combat", "Unity.UGUI"],
+  "autoReferenced": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Afterlight.Combat",
+  "rootNamespace": "Afterlight.Combat",
+  "references": ["Afterlight.Core"],
+  "autoReferenced": true
+}

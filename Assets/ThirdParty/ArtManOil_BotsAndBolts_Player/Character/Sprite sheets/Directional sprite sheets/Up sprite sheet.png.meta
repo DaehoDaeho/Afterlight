@@ -1,0 +1,2743 @@
+fileFormatVersion: 2
+guid: e273a88e1b9cb194abfd81252937a41c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7801854450801777094
+    second: Up sprite sheet_0
+  - first:
+      213: 7216771711324147560
+    second: Up sprite sheet_1
+  - first:
+      213: 6025026814393631062
+    second: Up sprite sheet_2
+  - first:
+      213: -5339192063878233069
+    second: Up sprite sheet_3
+  - first:
+      213: 1993731175737826063
+    second: Up sprite sheet_4
+  - first:
+      213: 8714202755904558955
+    second: Up sprite sheet_5
+  - first:
+      213: -3096924469363477816
+    second: Up sprite sheet_6
+  - first:
+      213: -8543354181940790087
+    second: Up sprite sheet_7
+  - first:
+      213: -8826891100271795006
+    second: Up sprite sheet_8
+  - first:
+      213: 8311110485848002858
+    second: Up sprite sheet_9
+  - first:
+      213: -1712349102643246486
+    second: Up sprite sheet_10
+  - first:
+      213: -4463597507041487778
+    second: Up sprite sheet_11
+  - first:
+      213: -2366618721291596687
+    second: Up sprite sheet_12
+  - first:
+      213: 2460181318330951217
+    second: Up sprite sheet_13
+  - first:
+      213: -1894008903070282776
+    second: Up sprite sheet_14
+  - first:
+      213: 1710674308180302753
+    second: Up sprite sheet_15
+  - first:
+      213: 7261586188461981104
+    second: Up sprite sheet_16
+  - first:
+      213: 1273886137753378238
+    second: Up sprite sheet_17
+  - first:
+      213: -7459176799693387506
+    second: Up sprite sheet_18
+  - first:
+      213: 49140164003687042
+    second: Up sprite sheet_19
+  - first:
+      213: -3477142221203189708
+    second: Up sprite sheet_20
+  - first:
+      213: -1831033786632991635
+    second: Up sprite sheet_21
+  - first:
+      213: -7937603782647311739
+    second: Up sprite sheet_22
+  - first:
+      213: 6773516395554145159
+    second: Up sprite sheet_23
+  - first:
+      213: -6514508095169921487
+    second: Up sprite sheet_24
+  - first:
+      213: -1501076699131862553
+    second: Up sprite sheet_25
+  - first:
+      213: -8486280430025222385
+    second: Up sprite sheet_26
+  - first:
+      213: 8947165344895513654
+    second: Up sprite sheet_27
+  - first:
+      213: -4463326748911723550
+    second: Up sprite sheet_28
+  - first:
+      213: 5812433875109938755
+    second: Up sprite sheet_29
+  - first:
+      213: -4612492177540571775
+    second: Up sprite sheet_30
+  - first:
+      213: -7927344556205596925
+    second: Up sprite sheet_31
+  - first:
+      213: 1083160597040772888
+    second: Up sprite sheet_32
+  - first:
+      213: -3233281207521697275
+    second: Up sprite sheet_33
+  - first:
+      213: -3237584248716722480
+    second: Up sprite sheet_34
+  - first:
+      213: -6403557847582758904
+    second: Up sprite sheet_35
+  - first:
+      213: 2398091768728558286
+    second: Up sprite sheet_36
+  - first:
+      213: 1764468227715202858
+    second: Up sprite sheet_37
+  - first:
+      213: -8854749366732656814
+    second: Up sprite sheet_38
+  - first:
+      213: -5638128019767908406
+    second: Up sprite sheet_39
+  - first:
+      213: -8627717627968411099
+    second: Up sprite sheet_40
+  - first:
+      213: -4046525022894618096
+    second: Up sprite sheet_41
+  - first:
+      213: -5614336600948205001
+    second: Up sprite sheet_42
+  - first:
+      213: -2449228364817939958
+    second: Up sprite sheet_43
+  - first:
+      213: 1549726825297550332
+    second: Up sprite sheet_44
+  - first:
+      213: -8578931688686313295
+    second: Up sprite sheet_45
+  - first:
+      213: -4769884663845552774
+    second: Up sprite sheet_46
+  - first:
+      213: 4162497283759943627
+    second: Up sprite sheet_47
+  - first:
+      213: 2929930963921637681
+    second: Up sprite sheet_48
+  - first:
+      213: 2821613490452474789
+    second: Up sprite sheet_49
+  - first:
+      213: 561490748737176827
+    second: Up sprite sheet_50
+  - first:
+      213: 6362294926857522942
+    second: Up sprite sheet_51
+  - first:
+      213: -4501906954676420771
+    second: Up sprite sheet_52
+  - first:
+      213: 6636881843528286649
+    second: Up sprite sheet_53
+  - first:
+      213: -5595987828876250919
+    second: Up sprite sheet_54
+  - first:
+      213: 1765094821865122416
+    second: Up sprite sheet_55
+  - first:
+      213: -2840593193911233769
+    second: Up sprite sheet_56
+  - first:
+      213: 3082809354376679175
+    second: Up sprite sheet_57
+  - first:
+      213: -1821256004296831032
+    second: Up sprite sheet_58
+  - first:
+      213: 3649027261134322
+    second: Up sprite sheet_59
+  - first:
+      213: 6384963376112396679
+    second: Up sprite sheet_60
+  - first:
+      213: 8499609467031022542
+    second: Up sprite sheet_61
+  - first:
+      213: 1751471899408024441
+    second: Up sprite sheet_62
+  - first:
+      213: 1845103418195281005
+    second: Up sprite sheet_63
+  - first:
+      213: 7630166879821725983
+    second: Up sprite sheet_64
+  - first:
+      213: 8372324012729793711
+    second: Up sprite sheet_65
+  - first:
+      213: -1915024325674025784
+    second: Up sprite sheet_66
+  - first:
+      213: -6460443315226350384
+    second: Up sprite sheet_67
+  - first:
+      213: 8450472742458877758
+    second: Up sprite sheet_68
+  - first:
+      213: 6497457191863848369
+    second: Up sprite sheet_69
+  - first:
+      213: 1420782188452569479
+    second: Up sprite sheet_70
+  - first:
+      213: 8862038816620119799
+    second: Up sprite sheet_71
+  - first:
+      213: -6964141076646403804
+    second: Up sprite sheet_72
+  - first:
+      213: -3340004541501085904
+    second: Up sprite sheet_73
+  - first:
+      213: -7148370998832792229
+    second: Up sprite sheet_74
+  - first:
+      213: -810885565915951011
+    second: Up sprite sheet_75
+  - first:
+      213: 3247404466043288309
+    second: Up sprite sheet_76
+  - first:
+      213: -4246237834085296836
+    second: Up sprite sheet_77
+  - first:
+      213: 3339004551622545640
+    second: Up sprite sheet_78
+  - first:
+      213: -2677771042029201794
+    second: Up sprite sheet_79
+  - first:
+      213: 8264467320289779701
+    second: Up sprite sheet_80
+  - first:
+      213: -1512810857149579199
+    second: Up sprite sheet_81
+  - first:
+      213: 2199274563171290750
+    second: Up sprite sheet_82
+  - first:
+      213: 5253812733841970948
+    second: Up sprite sheet_83
+  - first:
+      213: 6515979034243863056
+    second: Up sprite sheet_84
+  - first:
+      213: 3878107236634480275
+    second: Up sprite sheet_85
+  - first:
+      213: -8141465045920149465
+    second: Up sprite sheet_86
+  - first:
+      213: 3315779186173793894
+    second: Up sprite sheet_87
+  - first:
+      213: -6603072436846126123
+    second: Up sprite sheet_88
+  - first:
+      213: 7117221397408134699
+    second: Up sprite sheet_89
+  - first:
+      213: -3790974517162335359
+    second: Up sprite sheet_90
+  - first:
+      213: 6048639531459364203
+    second: Up sprite sheet_91
+  - first:
+      213: -1363702191330872989
+    second: Up sprite sheet_92
+  - first:
+      213: -6602192452183770044
+    second: Up sprite sheet_93
+  - first:
+      213: 8127963843046504303
+    second: Up sprite sheet_94
+  - first:
+      213: 8402286036475558617
+    second: Up sprite sheet_95
+  - first:
+      213: 2756463963103274186
+    second: Up sprite sheet_96
+  - first:
+      213: 2461515738475368718
+    second: Up sprite sheet_97
+  - first:
+      213: -5554427378842839762
+    second: Up sprite sheet_98
+  - first:
+      213: -5123191908739604008
+    second: Up sprite sheet_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Up sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1016
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c917597941c54c60800000000000000
+      internalID: 7801854450801777094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1016
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f4096a2af172460800000000000000
+      internalID: 7216771711324147560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1016
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651c22a37f13d9350800000000000000
+      internalID: 6025026814393631062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1016
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31404fc2b1167e5b0800000000000000
+      internalID: -5339192063878233069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1016
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b997be0f72bab10800000000000000
+      internalID: 1993731175737826063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 968
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67db669c311fe870800000000000000
+      internalID: 8714202755904558955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_6
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 968
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2ff537a938505d0800000000000000
+      internalID: -3096924469363477816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 968
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc321bd2a8ef6980800000000000000
+      internalID: -8543354181940790087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 968
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c42e39af45908580800000000000000
+      internalID: -8826891100271795006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 968
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a219ef5e3fef65370800000000000000
+      internalID: 8311110485848002858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_10
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 920
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a8d7540938c38e0800000000000000
+      internalID: -1712349102643246486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_11
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 920
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54197c67bd1e02c0800000000000000
+      internalID: -4463597507041487778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_12
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 920
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c00a6dfc4182fd0800000000000000
+      internalID: -2366618721291596687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_13
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 920
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1362b2adfd1542220800000000000000
+      internalID: 2460181318330951217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_14
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 920
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb811300f027b5e0800000000000000
+      internalID: -1894008903070282776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_15
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 872
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab597148398db710800000000000000
+      internalID: 1710674308180302753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_16
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 872
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdb8253a2656c460800000000000000
+      internalID: 7261586188461981104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 872
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd951561b0cda110800000000000000
+      internalID: 1273886137753378238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_18
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 872
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09c079983eab7890800000000000000
+      internalID: -7459176799693387506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_19
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 872
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae4a308b49ea000800000000000000
+      internalID: 49140164003687042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 823
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430dbaf8295bebfc0800000000000000
+      internalID: -3477142221203189708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_21
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 822
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c8008e87cd696e0800000000000000
+      internalID: -1831033786632991635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 822
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58292873a67f7d190800000000000000
+      internalID: -7937603782647311739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_23
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 775
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7830a4d264d500e50800000000000000
+      internalID: 6773516395554145159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_24
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 774
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e7dfc1761d795a0800000000000000
+      internalID: -6514508095169921487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_25
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 774
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e121a7f1ba1b2be0800000000000000
+      internalID: -1501076699131862553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_26
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 730
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f075fff39ecaa3a80800000000000000
+      internalID: -8486280430025222385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_27
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 727
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634be212a77ba2c70800000000000000
+      internalID: 8947165344895513654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_28
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 727
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb1e9638f31f02c0800000000000000
+      internalID: -4463326748911723550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_29
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 728
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346006650d9e9a050800000000000000
+      internalID: 5812433875109938755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_30
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 728
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d1d647dc22dffb0800000000000000
+      internalID: -4612492177540571775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_31
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 680
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f1d33802a6cf190800000000000000
+      internalID: -7927344556205596925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_32
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 680
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817b05df2d8280f00800000000000000
+      internalID: 1083160597040772888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_33
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 680
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50229b65fd31123d0800000000000000
+      internalID: -3233281207521697275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_34
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 680
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0def6dc774ac113d0800000000000000
+      internalID: -3237584248716722480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_35
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 680
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8082a2ca01ef127a0800000000000000
+      internalID: -6403557847582758904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_36
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 632
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca9add02cbb74120800000000000000
+      internalID: 2398091768728558286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_37
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 633
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f7d6a2186ac7810800000000000000
+      internalID: 1764468227715202858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_38
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 633
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25fe8cc8d5c9d1580800000000000000
+      internalID: -8854749366732656814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_39
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 634
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7ae87207851c1b0800000000000000
+      internalID: -5638128019767908406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_40
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 634
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a219a6780344880800000000000000
+      internalID: -8627717627968411099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_41
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 584
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a03ab5eead7d7c0800000000000000
+      internalID: -4046525022894618096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_42
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 584
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a12038b9ed512b0800000000000000
+      internalID: -5614336600948205001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_43
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 584
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02473d57c7920ed0800000000000000
+      internalID: -2449228364817939958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_44
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 584
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb11c8365cb18510800000000000000
+      internalID: 1549726825297550332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_45
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 536
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b0a28f051381f880800000000000000
+      internalID: -8578931688686313295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_46
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 536
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7df6ef8b27fdcdb0800000000000000
+      internalID: -4769884663845552774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_47
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 536
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf2a09c93924c930800000000000000
+      internalID: 4162497283759943627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_48
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 565
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13197f030b439a820800000000000000
+      internalID: 2929930963921637681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_49
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 536
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abaedf1582682720800000000000000
+      internalID: 2821613490452474789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_50
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 488
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4c52f6cd0dac700800000000000000
+      internalID: 561490748737176827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_51
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 488
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efecc9fe6896b4850800000000000000
+      internalID: 6362294926857522942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_52
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 488
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fb6a21a730681c0800000000000000
+      internalID: -4501906954676420771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_53
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 488
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b14ebb7fd0fa1c50800000000000000
+      internalID: 6636881843528286649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_54
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 488
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0fb6ce7be0752b0800000000000000
+      internalID: -5595987828876250919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_55
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 440
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae62c7360ee7810800000000000000
+      internalID: 1765094821865122416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_56
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 440
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713578d4a8f2498d0800000000000000
+      internalID: -2840593193911233769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_57
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 440
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f8fdd36c658ca20800000000000000
+      internalID: 3082809354376679175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_58
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 440
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf07d2405999b6e0800000000000000
+      internalID: -1821256004296831032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_59
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 440
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5fcad55c6fc0000800000000000000
+      internalID: 3649027261134322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_60
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 392
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789ee019c52fb9850800000000000000
+      internalID: 6384963376112396679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_61
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 392
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6ee307cda4f570800000000000000
+      internalID: 8499609467031022542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_62
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 392
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9734b4ea96a7e4810800000000000000
+      internalID: 1751471899408024441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_63
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 392
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64836778cf1b9910800000000000000
+      internalID: 1845103418195281005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_64
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 392
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1189b0d95cc3e960800000000000000
+      internalID: 7630166879821725983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_65
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 344
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac7b33c458703470800000000000000
+      internalID: 8372324012729793711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_66
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 344
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccb7f3a5877c65e0800000000000000
+      internalID: -1915024325674025784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_67
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 344
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dce260a805e756a0800000000000000
+      internalID: -6460443315226350384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_68
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 344
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37e16ecf2c164570800000000000000
+      internalID: 8450472742458877758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_69
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 344
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd0a5814ea9b2a50800000000000000
+      internalID: 6497457191863848369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_70
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 295
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781eaed6fd1a7b310800000000000000
+      internalID: 1420782188452569479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_71
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 294
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f68d52c9594cfa70800000000000000
+      internalID: 8862038816620119799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_72
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 294
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421e8c0a6966a5f90800000000000000
+      internalID: -6964141076646403804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_73
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 247
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037e2abc09be5a1d0800000000000000
+      internalID: -3340004541501085904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_74
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 246
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5dfdd34372ebcc90800000000000000
+      internalID: -7148370998832792229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_75
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 246
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d509612cfd72fb4f0800000000000000
+      internalID: -810885565915951011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_76
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 202
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faf6880829111d20800000000000000
+      internalID: 3247404466043288309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_77
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 199
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35958bff255215c0800000000000000
+      internalID: -4246237834085296836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_78
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 199
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0dfdae2f6865e20800000000000000
+      internalID: 3339004551622545640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_79
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 200
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76950abc65a6dad0800000000000000
+      internalID: -2677771042029201794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_80
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 200
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff52b3ad3941b270800000000000000
+      internalID: 8264467320289779701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_81
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 152
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140ce376a8a610be0800000000000000
+      internalID: -1512810857149579199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_82
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 152
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e806d1094658e10800000000000000
+      internalID: 2199274563171290750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_83
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 152
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407131578da49e840800000000000000
+      internalID: 5253812733841970948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_84
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 152
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0129ff398686d6a50800000000000000
+      internalID: 6515979034243863056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_85
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 152
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e48701cfdc1d530800000000000000
+      internalID: 3878107236634480275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_86
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 104
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7209ba21da4b30f80800000000000000
+      internalID: -8141465045920149465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_87
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 105
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666d5812a93040e20800000000000000
+      internalID: 3315779186173793894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_88
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 105
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db1d9f6a9c2d54a0800000000000000
+      internalID: -6603072436846126123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_89
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 106
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26325cf62375c260800000000000000
+      internalID: 7117221397408134699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_90
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 106
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1832bf713c0c36bc0800000000000000
+      internalID: -3790974517162335359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_91
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 56
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6545075b9511f350800000000000000
+      internalID: 6048639531459364203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_92
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 56
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3613d4a0518231de0800000000000000
+      internalID: -1363702191330872989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_93
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 56
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c32d4d1fc4064a0800000000000000
+      internalID: -6602192452183770044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_94
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 56
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67710c2d045cc070800000000000000
+      internalID: 8127963843046504303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_95
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 8
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dab95902aaea9470800000000000000
+      internalID: 8402286036475558617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_96
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 8
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4afecbe5de04620800000000000000
+      internalID: 2756463963103274186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_97
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 8
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e019bd0c58f092220800000000000000
+      internalID: 2461515738475368718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_98
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 37
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e255e514ab5bae2b0800000000000000
+      internalID: -5554427378842839762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Up sprite sheet_99
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 8
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1ab635a14c6e8b0800000000000000
+      internalID: -5123191908739604008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Up sprite sheet_0: 7801854450801777094
+      Up sprite sheet_1: 7216771711324147560
+      Up sprite sheet_10: -1712349102643246486
+      Up sprite sheet_11: -4463597507041487778
+      Up sprite sheet_12: -2366618721291596687
+      Up sprite sheet_13: 2460181318330951217
+      Up sprite sheet_14: -1894008903070282776
+      Up sprite sheet_15: 1710674308180302753
+      Up sprite sheet_16: 7261586188461981104
+      Up sprite sheet_17: 1273886137753378238
+      Up sprite sheet_18: -7459176799693387506
+      Up sprite sheet_19: 49140164003687042
+      Up sprite sheet_2: 6025026814393631062
+      Up sprite sheet_20: -3477142221203189708
+      Up sprite sheet_21: -1831033786632991635
+      Up sprite sheet_22: -7937603782647311739
+      Up sprite sheet_23: 6773516395554145159
+      Up sprite sheet_24: -6514508095169921487
+      Up sprite sheet_25: -1501076699131862553
+      Up sprite sheet_26: -8486280430025222385
+      Up sprite sheet_27: 8947165344895513654
+      Up sprite sheet_28: -4463326748911723550
+      Up sprite sheet_29: 5812433875109938755
+      Up sprite sheet_3: -5339192063878233069
+      Up sprite sheet_30: -4612492177540571775
+      Up sprite sheet_31: -7927344556205596925
+      Up sprite sheet_32: 1083160597040772888
+      Up sprite sheet_33: -3233281207521697275
+      Up sprite sheet_34: -3237584248716722480
+      Up sprite sheet_35: -6403557847582758904
+      Up sprite sheet_36: 2398091768728558286
+      Up sprite sheet_37: 1764468227715202858
+      Up sprite sheet_38: -8854749366732656814
+      Up sprite sheet_39: -5638128019767908406
+      Up sprite sheet_4: 1993731175737826063
+      Up sprite sheet_40: -8627717627968411099
+      Up sprite sheet_41: -4046525022894618096
+      Up sprite sheet_42: -5614336600948205001
+      Up sprite sheet_43: -2449228364817939958
+      Up sprite sheet_44: 1549726825297550332
+      Up sprite sheet_45: -8578931688686313295
+      Up sprite sheet_46: -4769884663845552774
+      Up sprite sheet_47: 4162497283759943627
+      Up sprite sheet_48: 2929930963921637681
+      Up sprite sheet_49: 2821613490452474789
+      Up sprite sheet_5: 8714202755904558955
+      Up sprite sheet_50: 561490748737176827
+      Up sprite sheet_51: 6362294926857522942
+      Up sprite sheet_52: -4501906954676420771
+      Up sprite sheet_53: 6636881843528286649
+      Up sprite sheet_54: -5595987828876250919
+      Up sprite sheet_55: 1765094821865122416
+      Up sprite sheet_56: -2840593193911233769
+      Up sprite sheet_57: 3082809354376679175
+      Up sprite sheet_58: -1821256004296831032
+      Up sprite sheet_59: 3649027261134322
+      Up sprite sheet_6: -3096924469363477816
+      Up sprite sheet_60: 6384963376112396679
+      Up sprite sheet_61: 8499609467031022542
+      Up sprite sheet_62: 1751471899408024441
+      Up sprite sheet_63: 1845103418195281005
+      Up sprite sheet_64: 7630166879821725983
+      Up sprite sheet_65: 8372324012729793711
+      Up sprite sheet_66: -1915024325674025784
+      Up sprite sheet_67: -6460443315226350384
+      Up sprite sheet_68: 8450472742458877758
+      Up sprite sheet_69: 6497457191863848369
+      Up sprite sheet_7: -8543354181940790087
+      Up sprite sheet_70: 1420782188452569479
+      Up sprite sheet_71: 8862038816620119799
+      Up sprite sheet_72: -6964141076646403804
+      Up sprite sheet_73: -3340004541501085904
+      Up sprite sheet_74: -7148370998832792229
+      Up sprite sheet_75: -810885565915951011
+      Up sprite sheet_76: 3247404466043288309
+      Up sprite sheet_77: -4246237834085296836
+      Up sprite sheet_78: 3339004551622545640
+      Up sprite sheet_79: -2677771042029201794
+      Up sprite sheet_8: -8826891100271795006
+      Up sprite sheet_80: 8264467320289779701
+      Up sprite sheet_81: -1512810857149579199
+      Up sprite sheet_82: 2199274563171290750
+      Up sprite sheet_83: 5253812733841970948
+      Up sprite sheet_84: 6515979034243863056
+      Up sprite sheet_85: 3878107236634480275
+      Up sprite sheet_86: -8141465045920149465
+      Up sprite sheet_87: 3315779186173793894
+      Up sprite sheet_88: -6603072436846126123
+      Up sprite sheet_89: 7117221397408134699
+      Up sprite sheet_9: 8311110485848002858
+      Up sprite sheet_90: -3790974517162335359
+      Up sprite sheet_91: 6048639531459364203
+      Up sprite sheet_92: -1363702191330872989
+      Up sprite sheet_93: -6602192452183770044
+      Up sprite sheet_94: 8127963843046504303
+      Up sprite sheet_95: 8402286036475558617
+      Up sprite sheet_96: 2756463963103274186
+      Up sprite sheet_97: 2461515738475368718
+      Up sprite sheet_98: -5554427378842839762
+      Up sprite sheet_99: -5123191908739604008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

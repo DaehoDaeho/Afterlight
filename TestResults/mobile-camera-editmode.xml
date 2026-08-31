@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="114" result="Passed" total="114" passed="114" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.6647759">
+  <test-suite type="TestSuite" id="1000" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="114" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.664776" total="114" passed="114" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1140" name="Afterlight.Tests.EditMode.dll" fullname="C:/SampleProject/Afterlight/Library/ScriptAssemblies/Afterlight.Tests.EditMode.dll" runstate="Runnable" testcasecount="114" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.655227" total="114" passed="114" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="11768" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1141" name="Afterlight" fullname="Afterlight" runstate="Runnable" testcasecount="114" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.653566" total="114" passed="114" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1142" name="Tests" fullname="Afterlight.Tests" runstate="Runnable" testcasecount="114" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.651968" total="114" passed="114" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="BalanceConfigurationTests" fullname="Afterlight.Tests.BalanceConfigurationTests" classname="Afterlight.Tests.BalanceConfigurationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.059845" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1004" name="PermanentUnlocks_HaveSingleRank" fullname="Afterlight.Tests.BalanceConfigurationTests.PermanentUnlocks_HaveSingleRank" methodname="PermanentUnlocks_HaveSingleRank" classname="Afterlight.Tests.BalanceConfigurationTests" runstate="Runnable" seed="1078263280" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.031079" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="RepairAsset_UsesRepairKindAndRemainsRepeatable" fullname="Afterlight.Tests.BalanceConfigurationTests.RepairAsset_UsesRepairKindAndRemainsRepeatable" methodname="RepairAsset_UsesRepairKindAndRemainsRepeatable" classname="Afterlight.Tests.BalanceConfigurationTests" runstate="Runnable" seed="539575133" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001925" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="ScalingUpgrades_HaveFiniteReleaseCaps" fullname="Afterlight.Tests.BalanceConfigurationTests.ScalingUpgrades_HaveFiniteReleaseCaps" methodname="ScalingUpgrades_HaveFiniteReleaseCaps" classname="Afterlight.Tests.BalanceConfigurationTests" runstate="Runnable" seed="1185932855" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.003770" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="UpgradeCatalog_HasExactlyOneAssetPerKind" fullname="Afterlight.Tests.BalanceConfigurationTests.UpgradeCatalog_HasExactlyOneAssetPerKind" methodname="UpgradeCatalog_HasExactlyOneAssetPerKind" classname="Afterlight.Tests.BalanceConfigurationTests" runstate="Runnable" seed="2040278428" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.005585" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1006" name="CrossPlatformDifficultyTests" fullname="Afterlight.Tests.CrossPlatformDifficultyTests" classname="Afterlight.Tests.CrossPlatformDifficultyTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.008794" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="BalancedRange_BuffsPortraitAndCapsWideScreenAdvantage" fullname="Afterlight.Tests.CrossPlatformDifficultyTests.BalancedRange_BuffsPortraitAndCapsWideScreenAdvantage" methodname="BalancedRange_BuffsPortraitAndCapsWideScreenAdvantage" classname="Afterlight.Tests.CrossPlatformDifficultyTests" runstate="Runnable" seed="2051569274" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002955" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="SpawnMargins_KeepPlatformsCloseWithoutBeingIdentical" fullname="Afterlight.Tests.CrossPlatformDifficultyTests.SpawnMargins_KeepPlatformsCloseWithoutBeingIdentical" methodname="SpawnMargins_KeepPlatformsCloseWithoutBeingIdentical" classname="Afterlight.Tests.CrossPlatformDifficultyTests" runstate="Runnable" seed="935683985" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002518" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="TouchJoystick_ReachesFullSpeedBeforeOuterEdge" fullname="Afterlight.Tests.CrossPlatformDifficultyTests.TouchJoystick_ReachesFullSpeedBeforeOuterEdge" methodname="TouchJoystick_ReachesFullSpeedBeforeOuterEdge" classname="Afterlight.Tests.CrossPlatformDifficultyTests" runstate="Runnable" seed="1076469981" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000980" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1010" name="DevelopmentRunPresetTests" fullname="Afterlight.Tests.DevelopmentRunPresetTests" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.007863" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1013" name="BossPreset_UsesBalancedEighteenPickBuild" fullname="Afterlight.Tests.DevelopmentRunPresetTests.BossPreset_UsesBalancedEighteenPickBuild" methodname="BossPreset_UsesBalancedEighteenPickBuild" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="1431718276" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001551" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="ElitePreset_ProvidesIntermediateCombatBuild" fullname="Afterlight.Tests.DevelopmentRunPresetTests.ElitePreset_ProvidesIntermediateCombatBuild" methodname="ElitePreset_ProvidesIntermediateCombatBuild" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="1252050358" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000917" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1017" name="Preset_UnlockAppearsBeforeDependentUpgrade" fullname="Afterlight.Tests.DevelopmentRunPresetTests.Preset_UnlockAppearsBeforeDependentUpgrade" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002592" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1014" name="Preset_UnlockAppearsBeforeDependentUpgrade(Elite,OrbitUnlock,OrbitDamage)" fullname="Afterlight.Tests.DevelopmentRunPresetTests.Preset_UnlockAppearsBeforeDependentUpgrade(Elite,OrbitUnlock,OrbitDamage)" methodname="Preset_UnlockAppearsBeforeDependentUpgrade" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="1463915265" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001200" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="Preset_UnlockAppearsBeforeDependentUpgrade(Elite,ArcUnlock,ArcDamage)" fullname="Afterlight.Tests.DevelopmentRunPresetTests.Preset_UnlockAppearsBeforeDependentUpgrade(Elite,ArcUnlock,ArcDamage)" methodname="Preset_UnlockAppearsBeforeDependentUpgrade" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="742500028" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000121" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="Preset_UnlockAppearsBeforeDependentUpgrade(Boss,MineUnlock,MineDamage)" fullname="Afterlight.Tests.DevelopmentRunPresetTests.Preset_UnlockAppearsBeforeDependentUpgrade(Boss,MineUnlock,MineDamage)" methodname="Preset_UnlockAppearsBeforeDependentUpgrade" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="663009081" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000101" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1011" name="StandardPreset_HasNoInjectedUpgrades" fullname="Afterlight.Tests.DevelopmentRunPresetTests.StandardPreset_HasNoInjectedUpgrades" methodname="StandardPreset_HasNoInjectedUpgrades" classname="Afterlight.Tests.DevelopmentRunPresetTests" runstate="Runnable" seed="1459228653" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000810" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1018" name="DifficultyCurveTests" fullname="Afterlight.Tests.DifficultyCurveTests" classname="Afterlight.Tests.DifficultyCurveTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.011071" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1021" name="EnemyRoles_AreIntroducedInReadableOrder" fullname="Afterlight.Tests.DifficultyCurveTests.EnemyRoles_AreIntroducedInReadableOrder" methodname="EnemyRoles_AreIntroducedInReadableOrder" classname="Afterlight.Tests.DifficultyCurveTests" runstate="Runnable" seed="1873302966" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.008418" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="FirstMinute_SpawnRateStaysBelowBasePulseFireRate" fullname="Afterlight.Tests.DifficultyCurveTests.FirstMinute_SpawnRateStaysBelowBasePulseFireRate" methodname="FirstMinute_SpawnRateStaysBelowBasePulseFireRate" classname="Afterlight.Tests.DifficultyCurveTests" runstate="Runnable" seed="2110925083" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000810" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="OpeningCrawler_IsDefeatedByOneBasePulseAndDealsForgivingDamage" fullname="Afterlight.Tests.DifficultyCurveTests.OpeningCrawler_IsDefeatedByOneBasePulseAndDealsForgivingDamage" methodname="OpeningCrawler_IsDefeatedByOneBasePulseAndDealsForgivingDamage" classname="Afterlight.Tests.DifficultyCurveTests" runstate="Runnable" seed="1030103700" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000524" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestSuite" id="1143" name="EditMode" fullname="Afterlight.Tests.EditMode" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.474709" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1112" name="AreaWeaponProgressionTests" fullname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests" classname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002397" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1113" name="LateRunDamageCurve_StaysWithinPlayableCeiling" fullname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests.LateRunDamageCurve_StaysWithinPlayableCeiling" methodname="LateRunDamageCurve_StaysWithinPlayableCeiling" classname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests" runstate="Runnable" seed="451972405" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000336" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1114" name="LateRunSpeedCurve_UsesSmallSteps" fullname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests.LateRunSpeedCurve_UsesSmallSteps" methodname="LateRunSpeedCurve_UsesSmallSteps" classname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests" runstate="Runnable" seed="1634073114" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000267" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1115" name="NewUnlockMilestones_AreInclusive" fullname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests.NewUnlockMilestones_AreInclusive" methodname="NewUnlockMilestones_AreInclusive" classname="Afterlight.Tests.EditMode.AreaWeaponProgressionTests" runstate="Runnable" seed="1324708773" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000596" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1116" name="AreaWeaponRuntimeTests" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.398504" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-suite type="ParameterizedMethod" id="1125" name="AreaWeaponAudioClip_IsImported" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.AreaWeaponAudioClip_IsImported" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.003571" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+                <properties />
+                <test-case id="1121" name="AreaWeaponAudioClip_IsImported(&quot;DeathShardLaunch&quot;)" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.AreaWeaponAudioClip_IsImported(&quot;DeathShardLaunch&quot;)" methodname="AreaWeaponAudioClip_IsImported" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="833451725" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001317" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1122" name="AreaWeaponAudioClip_IsImported(&quot;DeathShardImpact&quot;)" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.AreaWeaponAudioClip_IsImported(&quot;DeathShardImpact&quot;)" methodname="AreaWeaponAudioClip_IsImported" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="1175101646" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000515" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1123" name="AreaWeaponAudioClip_IsImported(&quot;LightningStrike&quot;)" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.AreaWeaponAudioClip_IsImported(&quot;LightningStrike&quot;)" methodname="AreaWeaponAudioClip_IsImported" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="694888194" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000350" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+                <test-case id="1124" name="AreaWeaponAudioClip_IsImported(&quot;UiClickStrong&quot;)" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.AreaWeaponAudioClip_IsImported(&quot;UiClickStrong&quot;)" methodname="AreaWeaponAudioClip_IsImported" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="293894203" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000296" asserts="0">
+                  <properties>
+                    <property name="retryIteration" value="0" />
+                    <property name="repeatIteration" value="0" />
+                  </properties>
+                </test-case>
+              </test-suite>
+              <test-case id="1118" name="DeathShardPrefab_ContainsPooledProjectileActor" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.DeathShardPrefab_ContainsPooledProjectileActor" methodname="DeathShardPrefab_ContainsPooledProjectileActor" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="1590145682" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001186" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1117" name="DeathShards_AlwaysUseThreeEvenlySeparatedDirections" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.DeathShards_AlwaysUseThreeEvenlySeparatedDirections" methodname="DeathShards_AlwaysUseThreeEvenlySeparatedDirections" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="743689855" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000808" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1120" name="GameplayLightningVisuals_StartHiddenAndSparksAreStretched" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.GameplayLightningVisuals_StartHiddenAndSparksAreStretched" methodname="GameplayLightningVisuals_StartHiddenAndSparksAreStretched" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="2022820331" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.384179" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="Lightning_DefaultsAreCloserAndMoreFrequent" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.Lightning_DefaultsAreCloserAndMoreFrequent" methodname="Lightning_DefaultsAreCloserAndMoreFrequent" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="1582492089" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000812" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="UiClickStrong_HasMobileAudiblePeakAndBody" fullname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests.UiClickStrong_HasMobileAudiblePeakAndBody" methodname="UiClickStrong_HasMobileAudiblePeakAndBody" classname="Afterlight.Tests.EditMode.AreaWeaponRuntimeTests" runstate="Runnable" seed="500043447" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.005598" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1127" name="PersistenceTests" fullname="Afterlight.Tests.EditMode.PersistenceTests" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.064768" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1131" name="AchievementRules_UnlockFromAccumulatedProfile" fullname="Afterlight.Tests.EditMode.PersistenceTests.AchievementRules_UnlockFromAccumulatedProfile" methodname="AchievementRules_UnlockFromAccumulatedProfile" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="1483773258" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.010234" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1130" name="DetailedRun_AccumulatesMetaStatisticsAndDiscoveries" fullname="Afterlight.Tests.EditMode.PersistenceTests.DetailedRun_AccumulatesMetaStatisticsAndDiscoveries" methodname="DetailedRun_AccumulatesMetaStatisticsAndDiscoveries" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="195489213" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001179" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1132" name="ProfileSanitize_RemovesUnsupportedFlagsAndNegativeValues" fullname="Afterlight.Tests.EditMode.PersistenceTests.ProfileSanitize_RemovesUnsupportedFlagsAndNegativeValues" methodname="ProfileSanitize_RemovesUnsupportedFlagsAndNegativeValues" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="963694524" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001259" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1129" name="RecordRun_AccumulatesRunsVictoriesAndBestTime" fullname="Afterlight.Tests.EditMode.PersistenceTests.RecordRun_AccumulatesRunsVictoriesAndBestTime" methodname="RecordRun_AccumulatesRunsVictoriesAndBestTime" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="535540599" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001501" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1134" name="Repository_LoadCorruptFile_ReturnsDefaults" fullname="Afterlight.Tests.EditMode.PersistenceTests.Repository_LoadCorruptFile_ReturnsDefaults" methodname="Repository_LoadCorruptFile_ReturnsDefaults" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="1598908506" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.007764" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Save data could not be loaded; defaults will be used. JSON parse error: Missing a name for object member.
+]]></output>
+              </test-case>
+              <test-case id="1133" name="Repository_SaveAndLoad_RoundTripsData" fullname="Afterlight.Tests.EditMode.PersistenceTests.Repository_SaveAndLoad_RoundTripsData" methodname="Repository_SaveAndLoad_RoundTripsData" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="1330549181" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.004886" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="SettingsSanitize_ClampsValuesAndSelectsSupportedFrameRate" fullname="Afterlight.Tests.EditMode.PersistenceTests.SettingsSanitize_ClampsValuesAndSelectsSupportedFrameRate" methodname="SettingsSanitize_ClampsValuesAndSelectsSupportedFrameRate" classname="Afterlight.Tests.EditMode.PersistenceTests" runstate="Runnable" seed="1354089581" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002126" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1135" name="SafeAreaTests" fullname="Afterlight.Tests.EditMode.SafeAreaTests" classname="Afterlight.Tests.EditMode.SafeAreaTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.006619" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1136" name="FullScreen_ReturnsFullAnchors" fullname="Afterlight.Tests.EditMode.SafeAreaTests.FullScreen_ReturnsFullAnchors" methodname="FullScreen_ReturnsFullAnchors" classname="Afterlight.Tests.EditMode.SafeAreaTests" runstate="Runnable" seed="1872427577" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002120" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="InvalidScreenSize_ReturnsSafeDefault" fullname="Afterlight.Tests.EditMode.SafeAreaTests.InvalidScreenSize_ReturnsSafeDefault" methodname="InvalidScreenSize_ReturnsSafeDefault" classname="Afterlight.Tests.EditMode.SafeAreaTests" runstate="Runnable" seed="1210769033" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000573" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="OutOfBoundsSafeArea_IsClamped" fullname="Afterlight.Tests.EditMode.SafeAreaTests.OutOfBoundsSafeArea_IsClamped" methodname="OutOfBoundsSafeArea_IsClamped" classname="Afterlight.Tests.EditMode.SafeAreaTests" runstate="Runnable" seed="584597540" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000506" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="PortraitNotch_ConvertsPixelInsetsToNormalizedAnchors" fullname="Afterlight.Tests.EditMode.SafeAreaTests.PortraitNotch_ConvertsPixelInsetsToNormalizedAnchors" methodname="PortraitNotch_ConvertsPixelInsetsToNormalizedAnchors" classname="Afterlight.Tests.EditMode.SafeAreaTests" runstate="Runnable" seed="1858533147" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000467" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1022" name="HealthTests" fullname="Afterlight.Tests.HealthTests" classname="Afterlight.Tests.HealthTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.006742" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1028" name="ApplyDamage_ClampsAtZeroAndDies" fullname="Afterlight.Tests.HealthTests.ApplyDamage_ClampsAtZeroAndDies" methodname="ApplyDamage_ClampsAtZeroAndDies" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="1703280686" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000843" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="Constructor_StartsAtMaximumHealth" fullname="Afterlight.Tests.HealthTests.Constructor_StartsAtMaximumHealth" methodname="Constructor_StartsAtMaximumHealth" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="335869405" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000290" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1027" name="Constructor_WithInvalidMaximum_Throws" fullname="Afterlight.Tests.HealthTests.Constructor_WithInvalidMaximum_Throws" classname="Afterlight.Tests.HealthTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.002282" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1025" name="Constructor_WithInvalidMaximum_Throws(0.0f)" fullname="Afterlight.Tests.HealthTests.Constructor_WithInvalidMaximum_Throws(0.0f)" methodname="Constructor_WithInvalidMaximum_Throws" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="209153972" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001326" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="Constructor_WithInvalidMaximum_Throws(-1.0f)" fullname="Afterlight.Tests.HealthTests.Constructor_WithInvalidMaximum_Throws(-1.0f)" methodname="Constructor_WithInvalidMaximum_Throws" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="1512557971" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000131" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1029" name="Reset_AfterDeath_RestoresMaximumHealth" fullname="Afterlight.Tests.HealthTests.Reset_AfterDeath_RestoresMaximumHealth" methodname="Reset_AfterDeath_RestoresMaximumHealth" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="1082527503" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000415" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="Restore_DoesNotExceedMaximum" fullname="Afterlight.Tests.HealthTests.Restore_DoesNotExceedMaximum" methodname="Restore_DoesNotExceedMaximum" classname="Afterlight.Tests.HealthTests" runstate="Runnable" seed="229270557" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.000348" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1030" name="LocalizationConsistencyTests" fullname="Afterlight.Tests.LocalizationConsistencyTests" classname="Afterlight.Tests.LocalizationConsistencyTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.015686" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1033" name="UnsupportedSystemLanguage_ResolvesToSupportedFallback" fullname="Afterlight.Tests.LocalizationConsistencyTests.UnsupportedSystemLanguage_ResolvesToSupportedFallback" methodname="UnsupportedSystemLanguage_ResolvesToSupportedFallback" classname="Afterlight.Tests.LocalizationConsistencyTests" runstate="Runnable" seed="1830575064" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.001177" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="UpgradeCatalog_HasCompletePlayerFacingText" fullname="Afterlight.Tests.LocalizationConsistencyTests.UpgradeCatalog_HasCompletePlayerFacingText" methodname="UpgradeCatalog_HasCompletePlayerFacingText" classname="Afterlight.Tests.LocalizationConsistencyTests" runstate="Runnable" seed="1893565499" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.006429" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="UpgradeCatalog_ProvidesKoreanAndEnglishRuntimeText" fullname="Afterlight.Tests.LocalizationConsistencyTests.UpgradeCatalog_ProvidesKoreanAndEnglishRuntimeText" methodname="UpgradeCatalog_ProvidesKoreanAndEnglishRuntimeText" classname="Afterlight.Tests.LocalizationConsistencyTests" runstate="Runnable" seed="1666531421" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:04Z" duration="0.006254" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1034" name="ProgressionTests" fullname="Afterlight.Tests.ProgressionTests" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" testcasecount="24" result="Passed" start-time="2026-08-30 06:33:04Z" end-time="2026-08-30 06:33:05Z" duration="0.013619" total="24" passed="24" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1040" name="CameraStartingView_WidensOnlyOnMobile" fullname="Afterlight.Tests.ProgressionTests.CameraStartingView_WidensOnlyOnMobile" methodname="CameraStartingView_WidensOnlyOnMobile" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="954111634" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000541" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1035" name="CombinedMovementInput_NormalizesDiagonalAndOpposingDirections" fullname="Afterlight.Tests.ProgressionTests.CombinedMovementInput_NormalizesDiagonalAndOpposingDirections" methodname="CombinedMovementInput_NormalizesDiagonalAndOpposingDirections" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="301925627" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000844" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1062" name="RepairEligibility_RequiresMeaningfulMissingHealth" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.002718" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1056" name="RepairEligibility_RequiresMeaningfulMissingHealth(100.0f,100.0f,False)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(100.0f,100.0f,False)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1454752819" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000496" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="RepairEligibility_RequiresMeaningfulMissingHealth(99.995f,100.0f,False)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(99.995f,100.0f,False)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1095565386" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000134" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="RepairEligibility_RequiresMeaningfulMissingHealth(99.0f,100.0f,True)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(99.0f,100.0f,True)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="620150306" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000100" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="RepairEligibility_RequiresMeaningfulMissingHealth(1.0f,100.0f,True)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(1.0f,100.0f,True)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1258141642" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000099" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="RepairEligibility_RequiresMeaningfulMissingHealth(-1.0f,100.0f,False)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(-1.0f,100.0f,False)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="760069629" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000093" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="RepairEligibility_RequiresMeaningfulMissingHealth(50.0f,0.0f,False)" fullname="Afterlight.Tests.ProgressionTests.RepairEligibility_RequiresMeaningfulMissingHealth(50.0f,0.0f,False)" methodname="RepairEligibility_RequiresMeaningfulMissingHealth" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="730190519" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000098" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1039" name="RepeatingFloor_SnapsNearPlayerAtAnyDistance" fullname="Afterlight.Tests.ProgressionTests.RepeatingFloor_SnapsNearPlayerAtAnyDistance" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001663" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1036" name="RepeatingFloor_SnapsNearPlayerAtAnyDistance(0.0f,0.0f,0.0f,0.0f)" fullname="Afterlight.Tests.ProgressionTests.RepeatingFloor_SnapsNearPlayerAtAnyDistance(0.0f,0.0f,0.0f,0.0f)" methodname="RepeatingFloor_SnapsNearPlayerAtAnyDistance" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="45685380" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000529" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="RepeatingFloor_SnapsNearPlayerAtAnyDistance(27.0f,-26.0f,30.0f,-30.0f)" fullname="Afterlight.Tests.ProgressionTests.RepeatingFloor_SnapsNearPlayerAtAnyDistance(27.0f,-26.0f,30.0f,-30.0f)" methodname="RepeatingFloor_SnapsNearPlayerAtAnyDistance" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="195258838" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000128" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="RepeatingFloor_SnapsNearPlayerAtAnyDistance(1003.0f,-998.0f,1000.0f,-1000.0f)" fullname="Afterlight.Tests.ProgressionTests.RepeatingFloor_SnapsNearPlayerAtAnyDistance(1003.0f,-998.0f,1000.0f,-1000.0f)" methodname="RepeatingFloor_SnapsNearPlayerAtAnyDistance" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="633976863" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000111" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1046" name="RequiredExperience_MatchesFormula" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.002081" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1041" name="RequiredExperience_MatchesFormula(1,8)" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula(1,8)" methodname="RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1077141275" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000356" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="RequiredExperience_MatchesFormula(2,11)" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula(2,11)" methodname="RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="738460299" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="RequiredExperience_MatchesFormula(5,26)" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula(5,26)" methodname="RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1747287869" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000107" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="RequiredExperience_MatchesFormula(10,65)" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula(10,65)" methodname="RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="622366012" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="RequiredExperience_MatchesFormula(30,413)" fullname="Afterlight.Tests.ProgressionTests.RequiredExperience_MatchesFormula(30,413)" methodname="RequiredExperience_MatchesFormula" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1709375931" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1054" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.002521" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1047" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(2,3,5,False)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(2,3,5,False)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1995918469" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000296" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1048" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(3,3,5,True)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(3,3,5,True)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1729823863" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000101" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1049" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(5,3,5,True)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(5,3,5,True)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1222820045" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000102" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(6,3,5,False)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(6,3,5,False)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1192680957" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000098" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(6,6,8,True)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(6,6,8,True)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1882671242" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000096" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(9,9,11,True)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(9,9,11,True)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1170787913" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000099" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="UnlockMilestone_IncludesOnlyConfiguredLevelRange(12,9,11,False)" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_IncludesOnlyConfiguredLevelRange(12,9,11,False)" methodname="UnlockMilestone_IncludesOnlyConfiguredLevelRange" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1300647538" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000088" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1055" name="UnlockMilestone_RejectsInvalidRanges" fullname="Afterlight.Tests.ProgressionTests.UnlockMilestone_RejectsInvalidRanges" methodname="UnlockMilestone_RejectsInvalidRanges" classname="Afterlight.Tests.ProgressionTests" runstate="Runnable" seed="1638554503" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000160" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1063" name="RangedReachUpgradeTests" fullname="Afterlight.Tests.RangedReachUpgradeTests" classname="Afterlight.Tests.RangedReachUpgradeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.002331" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1064" name="Apply_ExpandsAllRangedWeaponsAndCapsVision" fullname="Afterlight.Tests.RangedReachUpgradeTests.Apply_ExpandsAllRangedWeaponsAndCapsVision" methodname="Apply_ExpandsAllRangedWeaponsAndCapsVision" classname="Afterlight.Tests.RangedReachUpgradeTests" runstate="Runnable" seed="1134018545" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001624" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1065" name="RunTelemetryTests" fullname="Afterlight.Tests.RunTelemetryTests" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.026365" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1068" name="Analyzer_AggregatesReleaseBalanceMetrics" fullname="Afterlight.Tests.RunTelemetryTests.Analyzer_AggregatesReleaseBalanceMetrics" methodname="Analyzer_AggregatesReleaseBalanceMetrics" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="1752757640" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.004121" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1069" name="Analyzer_EmptyInput_ReturnsZeroMetrics" fullname="Afterlight.Tests.RunTelemetryTests.Analyzer_EmptyInput_ReturnsZeroMetrics" methodname="Analyzer_EmptyInput_ReturnsZeroMetrics" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="978370895" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000500" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1073" name="EfficiencyAnalyzer_BasePulseRun_ComputesFiftyPercentEfficiency" fullname="Afterlight.Tests.RunTelemetryTests.EfficiencyAnalyzer_BasePulseRun_ComputesFiftyPercentEfficiency" methodname="EfficiencyAnalyzer_BasePulseRun_ComputesFiftyPercentEfficiency" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="429209249" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.004865" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1074" name="EfficiencyAnalyzer_UnlockAtFiveSeconds_IntegratesRemainingTimeOnly" fullname="Afterlight.Tests.RunTelemetryTests.EfficiencyAnalyzer_UnlockAtFiveSeconds_IntegratesRemainingTimeOnly" methodname="EfficiencyAnalyzer_UnlockAtFiveSeconds_IntegratesRemainingTimeOnly" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="1108649804" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001169" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1067" name="Repository_Save_ReplacesSessionAtomically" fullname="Afterlight.Tests.RunTelemetryTests.Repository_Save_ReplacesSessionAtomically" methodname="Repository_Save_ReplacesSessionAtomically" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="1412234905" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.004457" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1066" name="Repository_Save_WritesCompleteReadableReport" fullname="Afterlight.Tests.RunTelemetryTests.Repository_Save_WritesCompleteReadableReport" methodname="Repository_Save_WritesCompleteReadableReport" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="1362813931" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.005374" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1072" name="SummaryFormatter_BossDefeat_ShowsBossCheck" fullname="Afterlight.Tests.RunTelemetryTests.SummaryFormatter_BossDefeat_ShowsBossCheck" methodname="SummaryFormatter_BossDefeat_ShowsBossCheck" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="1579347894" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001768" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1071" name="SummaryFormatter_EarlyHighDamageDefeat_ShowsWarnings" fullname="Afterlight.Tests.RunTelemetryTests.SummaryFormatter_EarlyHighDamageDefeat_ShowsWarnings" methodname="SummaryFormatter_EarlyHighDamageDefeat_ShowsWarnings" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="720060705" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000350" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1070" name="SummaryFormatter_HealthyVictory_ShowsNoBalanceFlags" fullname="Afterlight.Tests.RunTelemetryTests.SummaryFormatter_HealthyVictory_ShowsNoBalanceFlags" methodname="SummaryFormatter_HealthyVictory_ShowsNoBalanceFlags" classname="Afterlight.Tests.RunTelemetryTests" runstate="Runnable" seed="558859496" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000586" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1075" name="WaveScalingTests" fullname="Afterlight.Tests.WaveScalingTests" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.005609" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1083" name="DamageMultiplier_MatchesDesignBoundaries" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.002510" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1076" name="DamageMultiplier_MatchesDesignBoundaries(0.0f,1.0f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(0.0f,1.0f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="565468980" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000270" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="DamageMultiplier_MatchesDesignBoundaries(179.99f,1.0f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(179.99f,1.0f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="1990955258" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="DamageMultiplier_MatchesDesignBoundaries(180.0f,1.05f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(180.0f,1.05f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="1448008179" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1079" name="DamageMultiplier_MatchesDesignBoundaries(270.0f,1.1f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(270.0f,1.1f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="145388605" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1080" name="DamageMultiplier_MatchesDesignBoundaries(360.0f,1.18f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(360.0f,1.18f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="710483381" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1081" name="DamageMultiplier_MatchesDesignBoundaries(420.0f,1.28f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(420.0f,1.28f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="146377397" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1082" name="DamageMultiplier_MatchesDesignBoundaries(480.0f,1.4f)" fullname="Afterlight.Tests.WaveScalingTests.DamageMultiplier_MatchesDesignBoundaries(480.0f,1.4f)" methodname="DamageMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="780175903" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1090" name="SpeedMultiplier_MatchesDesignBoundaries" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001968" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1084" name="SpeedMultiplier_MatchesDesignBoundaries(0.0f,1.0f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(0.0f,1.0f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="603553476" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1085" name="SpeedMultiplier_MatchesDesignBoundaries(239.99f,1.0f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(239.99f,1.0f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="1520166802" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000084" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="SpeedMultiplier_MatchesDesignBoundaries(240.0f,1.03f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(240.0f,1.03f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="1201374957" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000080" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1087" name="SpeedMultiplier_MatchesDesignBoundaries(330.0f,1.07f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(330.0f,1.07f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="666949812" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000082" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1088" name="SpeedMultiplier_MatchesDesignBoundaries(420.0f,1.12f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(420.0f,1.12f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="1650824959" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="SpeedMultiplier_MatchesDesignBoundaries(480.0f,1.18f)" fullname="Afterlight.Tests.WaveScalingTests.SpeedMultiplier_MatchesDesignBoundaries(480.0f,1.18f)" methodname="SpeedMultiplier_MatchesDesignBoundaries" classname="Afterlight.Tests.WaveScalingTests" runstate="Runnable" seed="80176048" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000083" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1091" name="WeaponBalanceSimulationTests" fullname="Afterlight.Tests.WeaponBalanceSimulationTests" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.004251" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1095" name="BalancedReleaseBuild_UsesExactlyEighteenPicks" fullname="Afterlight.Tests.WeaponBalanceSimulationTests.BalancedReleaseBuild_UsesExactlyEighteenPicks" methodname="BalancedReleaseBuild_UsesExactlyEighteenPicks" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" seed="789195390" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000921" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1094" name="MaximumArcBuild_SeparatesBossAndSwarmDps" fullname="Afterlight.Tests.WeaponBalanceSimulationTests.MaximumArcBuild_SeparatesBossAndSwarmDps" methodname="MaximumArcBuild_SeparatesBossAndSwarmDps" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" seed="1290207157" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000229" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1093" name="MaximumPulseBuild_MatchesDamageCoolingAndProjectileCaps" fullname="Afterlight.Tests.WeaponBalanceSimulationTests.MaximumPulseBuild_MatchesDamageCoolingAndProjectileCaps" methodname="MaximumPulseBuild_MatchesDamageCoolingAndProjectileCaps" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" seed="2076775493" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000185" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1096" name="ReleaseBuildCatalog_ContainsAllSpecializations" fullname="Afterlight.Tests.WeaponBalanceSimulationTests.ReleaseBuildCatalog_ContainsAllSpecializations" methodname="ReleaseBuildCatalog_ContainsAllSpecializations" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" seed="486239847" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.001016" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1092" name="StartingBuild_UsesBasePulseNeedleOnly" fullname="Afterlight.Tests.WeaponBalanceSimulationTests.StartingBuild_UsesBasePulseNeedleOnly" methodname="StartingBuild_UsesBasePulseNeedleOnly" classname="Afterlight.Tests.WeaponBalanceSimulationTests" runstate="Runnable" seed="47944384" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000248" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1097" name="WeaponUpgradeTests" fullname="Afterlight.Tests.WeaponUpgradeTests" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.009282" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1104" name="ArcChainUpgrade_StopsAtSevenTargets" fullname="Afterlight.Tests.WeaponUpgradeTests.ArcChainUpgrade_StopsAtSevenTargets" methodname="ArcChainUpgrade_StopsAtSevenTargets" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1908286576" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000478" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1105" name="ArcCoolingUpgrade_StopsAtMinimumInterval" fullname="Afterlight.Tests.WeaponUpgradeTests.ArcCoolingUpgrade_StopsAtMinimumInterval" methodname="ArcCoolingUpgrade_StopsAtMinimumInterval" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1744318022" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000350" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1106" name="ArcShockUpgrade_IsIdempotent" fullname="Afterlight.Tests.WeaponUpgradeTests.ArcShockUpgrade_IsIdempotent" methodname="ArcShockUpgrade_IsIdempotent" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="252142468" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000322" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1098" name="FrostCoreUpgrades_RespectReleaseCaps" fullname="Afterlight.Tests.WeaponUpgradeTests.FrostCoreUpgrades_RespectReleaseCaps" methodname="FrostCoreUpgrades_RespectReleaseCaps" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="127499784" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000498" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1109" name="MineCapacityUpgrade_StopsAtEight" fullname="Afterlight.Tests.WeaponUpgradeTests.MineCapacityUpgrade_StopsAtEight" methodname="MineCapacityUpgrade_StopsAtEight" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="522813953" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000354" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1108" name="MineFrequencyUpgrade_StopsAtMinimumDistance" fullname="Afterlight.Tests.WeaponUpgradeTests.MineFrequencyUpgrade_StopsAtMinimumDistance" methodname="MineFrequencyUpgrade_StopsAtMinimumDistance" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="776383062" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000328" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1111" name="MineOverheatUpgrade_IsIdempotent" fullname="Afterlight.Tests.WeaponUpgradeTests.MineOverheatUpgrade_IsIdempotent" methodname="MineOverheatUpgrade_IsIdempotent" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="800471448" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000279" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1110" name="MineRadiusUpgrade_AppliesAllFourReleaseRanks" fullname="Afterlight.Tests.WeaponUpgradeTests.MineRadiusUpgrade_AppliesAllFourReleaseRanks" methodname="MineRadiusUpgrade_AppliesAllFourReleaseRanks" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1220164755" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000331" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1107" name="OrbitSpeedUpgrade_AppliesAllFourReleaseRanks" fullname="Afterlight.Tests.WeaponUpgradeTests.OrbitSpeedUpgrade_AppliesAllFourReleaseRanks" methodname="OrbitSpeedUpgrade_AppliesAllFourReleaseRanks" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1055305449" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000344" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1101" name="PulseCoolingUpgrade_StopsAtMinimumInterval" fullname="Afterlight.Tests.WeaponUpgradeTests.PulseCoolingUpgrade_StopsAtMinimumInterval" methodname="PulseCoolingUpgrade_StopsAtMinimumInterval" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1908628747" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000344" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1099" name="PulseDamageUpgrade_IncreasesDamage" fullname="Afterlight.Tests.WeaponUpgradeTests.PulseDamageUpgrade_IncreasesDamage" methodname="PulseDamageUpgrade_IncreasesDamage" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="2133278854" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000311" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1102" name="PulsePiercingUpgrade_StopsAtThreeAdditionalEnemies" fullname="Afterlight.Tests.WeaponUpgradeTests.PulsePiercingUpgrade_StopsAtThreeAdditionalEnemies" methodname="PulsePiercingUpgrade_StopsAtThreeAdditionalEnemies" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="925569121" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000326" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1100" name="PulseProjectileUpgrade_StopsAtThree" fullname="Afterlight.Tests.WeaponUpgradeTests.PulseProjectileUpgrade_StopsAtThree" methodname="PulseProjectileUpgrade_StopsAtThree" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="1618776638" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000306" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1103" name="RangedRangeUpgrade_IncreasesEveryRangedWeapon" fullname="Afterlight.Tests.WeaponUpgradeTests.RangedRangeUpgrade_IncreasesEveryRangedWeapon" methodname="RangedRangeUpgrade_IncreasesEveryRangedWeapon" classname="Afterlight.Tests.WeaponUpgradeTests" runstate="Runnable" seed="517360783" result="Passed" start-time="2026-08-30 06:33:05Z" end-time="2026-08-30 06:33:05Z" duration="0.000382" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/relayer/AppData/LocalLow/Relayer Indie/Afterlight\TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

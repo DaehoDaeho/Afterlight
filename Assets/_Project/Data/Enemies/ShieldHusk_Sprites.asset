@@ -1,0 +1,1938 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &-5859798755248793356
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_04
+  m_Rect:
+    serializedVersion: 2
+    x: 32
+    y: 32
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &-3967250145756159475
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_06
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &-3765428001425334716
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_08
+  m_Rect:
+    serializedVersion: 2
+    x: 64
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &-3178887909820449707
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_01
+  m_Rect:
+    serializedVersion: 2
+    x: 32
+    y: 64
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000003f0000003f000000000000f03e000000bf000000000000003f0000e0be00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &-2771101423792173007
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_02
+  m_Rect:
+    serializedVersion: 2
+    x: 64
+    y: 64
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &-1137901338107021136
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_05
+  m_Rect:
+    serializedVersion: 2
+    x: 64
+    y: 32
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000f03e0000003f000000000000003f000000bf000000000000003f0000f03e00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 9
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 5
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 040003000100000001000300020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 5
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 104
+      _typelessdata: 0000f03e0000003f000000000000003f000000bf000000000000003f0000f03e00000000000000bf0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 64
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 80, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!28 &2800000
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_Sprites
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 96
+  m_Height: 96
+  m_CompleteImageSize: 36864
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 0
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 36864
+  _typelessdata: 000000ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffff000000ff000000000000000000000000000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ffd900ffff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff0000000000000000000000ffd900ffff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff948b67ff000000ff000000ff948b67ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff9301acff000000ff000000ffd900ffffd900ffff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff9301acff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffff000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff0000000000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff00000000000000ffd900ffff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff000000ff000000ff9301acff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ff000000ff000000ffd900ffff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff9301acff9301acff9301acff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffd900ffffb100d0ff000000ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffb100d0ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff00000000000000ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000ffd900ffff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffb100d0ff000000ff000000ffd900ffff000000ff000000000000000000000000000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ffd900ffff000000ff0000000000000000000000000000000000000000000000ffd900ffff000000ff00000000000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff0000000000000000000000ffd900ffffb100d0ff9301acff000000ff0000000000000000000000000000000000000000000000ffd900ffff000000ff00000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff0000000000000000000000ffd900ffff000000ff000000ff0000000000000000000000ffd900ffff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff0000000000000000000000ffd900ffff000000ff000000000000000000000000000000ffd900ffff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff00000000000000ffd900ffffb100d0ff9301acff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff948b67ff000000ff000000ff948b67ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff00000000000000ffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffb100d0ff000000ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffb100d0ff9301acff000000ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff00000000000000000000000000000000000000ffd900ffff000000ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff000000000000000000000000000000ffd900ffffb100d0ff9301acff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff0000000000000000000000000000000000000000000000ffd900ffff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff00000000000000000000000000000000000000ffd900ffff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff00000000000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff00000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff0000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ff0000000000000000000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000000000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ff0000000000000000000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ff000000ff00000000000000ffd900ffff000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff0000000000000000000000ff0000000000000000000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ffd900ffff000000ff000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff00000000000000ffb100d0ff000000ff000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff00000000000000ffd900ffff000000ff00000000000000ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff000000ff000000ffd900ffff000000ff000000ffd900ffffb100d0ff000000ff000000ff9301acff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ff000000ffb100d0ffb100d0ff000000ff000000ffd900ffffb100d0ff000000ff000000ff9301acff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ff000000ff000000ffd900ffff000000ff000000ffd900ffffb100d0ff000000ff000000ffb100d0ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ff9301acff9301acff9301acff000000ff00000000000000ffd900ffffb100d0ffb100d0ff9301acff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000ffd900ffffd900ffffd900ffff000000ff00000000000000ffd900ffffb100d0ffb100d0ffb100d0ff9301acff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff000000ffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff000000000000000000000000000000ffd900ffff000000ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000000000000000000000000000ffd900ffffd900ffff000000ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffb100d0ff000000ff00000000000000ff000000ffd900ffffd900ffff000000ff000000ff0000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ffd900ffffd900ffff000000ff0000000000000000000000000000000000000000000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000000000000000000000000000000000000000000000000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff00000000000000ff000000ff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000ff000000ff000000ff0000000000000000000000000000000000000000000000ffd900ffffb100d0ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ff000000ffd900ffffb100d0ffb100d0ff000000ff000000ffd900ffff000000ff000000000000000000000000000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ffd900ffff000000ff00000000000000000000000000000000000000ffd900ffff000000ff0000000000000000000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff0000000000000000000000ffd900ffffd900ffffb100d0ff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ff0000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000000000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff0000000000000000000000ffd900ffff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ff0000000000000000000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff00000000000000ff000000ffb100d0ffb100d0ff000000ff0000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff948b67ff000000ff000000ff948b67ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff00000000000000ffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff948b67ff000000ff000000ff948b67ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ff000000ffd900ffffb100d0ff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ff00000000000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff948b67ff000000ff000000ff948b67ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff00000000000000ffd900ffffb100d0ff9301acff000000ff000000ffd900ffffd900ffff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffb100d0ffb100d0ff000000ff000000ffd900ffffd900ffff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff9301acff9301acff000000ffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffb100d0ff9301acff000000ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ffd900ffffd900ffff000000ff0000000000000000000000ffd900ffffb100d0ffb100d0ff000000ffd900ffffd900ffff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff9301acff9301acff000000ff000000ff000000000000000000000000000000ffd900ffffb100d0ff9301acff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff000000000000000000000000000000ffd900ffffb100d0ff9301acff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000ff00000000000000000000000000000000000000ffd900ffff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000000000000000000000000000ffd900ffffb100d0ff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff00000000000000000000000000000000000000ffd900ffff000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff00000000000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff9301acff820098ff820098ff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff000000000000000000000000000000ff000000ffd900ffffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff820098ff820098ff000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ff948b67ff000000ff948b67ff000000ff948b67ff948b67ff000000ff948b67ff000000ff948b67ff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096ffff000000ff000000ff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096ffff000000ff000000ff000000fff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096ffff000000ffd900ffffd900ffffd900ffff000000fff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff000000fff096fffff096ffff000000ff000000ff000000fff096fffff096ffff000000ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff000000ffd900ffffd900ffffd900ffffd900ffff000000fff096fffff096fffff096fffff096fffff096ffff000000ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff9301acff9301acff000000fff096fffff096fffff096fffff096fffff096ffff000000ff820098ff820098ff820098ff820098ff000000ff00000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffff000000ff000000fff096fffff096fffff096ffff000000ff000000ffb100d0ffb100d0ff000000ff000000ff000000ff000000ff9301acff9301acff000000ff000000fff096fffff096fffff096ffff000000ff000000ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffff000000ff000000ff000000ffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff000000ff000000ff000000ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096ffff000000ff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff820098ff820098ff000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff820098ff820098ff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096ffff000000ffd900ffffd900ffff000000fff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff820098ff820098ff000000ff0000000000000000000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000000000000000000000000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000000000000000000000000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000fff096fffff096fffff096ffff000000ff000000fff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ff00000000000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000000000000000000000000000ffd900ffff000000ff00000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff0000000000000000000000ff00000000000000ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ff000000fff096fffff096fffff096fffff096fffff096fffff096ffff000000ff9301acff9301acff9301acff9301acff9301acff9301acff9301acff000000ff00000000000000ffd900ffff000000ff000000ff000000ff000000000000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff0000000000000000000000ff00000000000000ffd900ffff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff00000000000000ffd900ffff000000ff000000ffd900ffff000000ff00000000000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000fff096fffff096fffff096fffff096ffff000000ff000000ff9301acff9301acff9301acff9301acff9301acff9301acff000000ff000000ff000000ffd900ffffb100d0ff000000ff000000ffd900ffff000000ff00000000000000ffd900ffff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffff000000ff00000000000000ffd900ffff000000ff000000ffd900ffffb100d0ff000000ff000000ff9301acff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ff000000ff000000ffd900ffff000000ff000000ffd900ffffb100d0ff000000ffb100d0ff9301acff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ff000000ff000000ff000000ff000000ffb100d0ffb100d0ffb100d0ff9301acff9301acff9301acff9301acff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff00000000000000ffd900ffff000000ff000000ffd900ffffb100d0ff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ffd900ffffb100d0ff000000ffd900ffffb100d0ff000000ff000000ffd900ffffb100d0ffb100d0ffb100d0ff9301acff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000ffd900ffffb100d0ffb100d0ffb100d0ff000000ff00000000000000ffd900ffffb100d0ffb100d0ff9301acff000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ffd900ffffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffd900ffffd900ffffb100d0ff000000ff000000ff0000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ffd900ffffd900ffffb100d0ff000000ff0000000000000000000000ffd900ffffd900ffff000000ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff00000000000000000000000000000000000000ffd900ffffd900ffffb100d0ff000000ff00000000000000ffd900ffffd900ffffb100d0ff000000ff000000000000000000000000000000ff000000ff000000ffd900ffffd900ffffd900ffffd900ffffb100d0ffb100d0ffb100d0ffb100d0ff000000ff000000ff000000ff000000000000000000000000000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff00000000000000000000000000000000000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff0000000000000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000000000000000000000000000ff000000ff000000ff00000000000000000000000000000000000000000000000000000000000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000ff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!213 &733565868673358734
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_03
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 32
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 32
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 48}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &3780602127362825878
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_07
+  m_Rect:
+    serializedVersion: 2
+    x: 32
+    y: 0
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000001000200020001000300
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f0000003f00000000000000bf000000bf000000000000003f000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 32
+      y: 0
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 48, z: 32, w: 16}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
+--- !u!213 &6501017049223366633
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShieldHusk_00
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 64
+    width: 32
+    height: 32
+  m_Offset: {x: 0, y: 0}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 32
+  m_Pivot: {x: 0.5, y: 0.5}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_PackingTag: 
+  m_RenderDataKey:
+    00000000000000000000000000000000: 0
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 2800000}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 6
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 4
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 030000000100020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 4
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 80
+      _typelessdata: 000000bf0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 64
+      width: 32
+      height: 32
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 64
+    uvTransform: {x: 32, y: 16, z: 32, w: 80}
+    downscaleMultiplier: 1
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID: 
