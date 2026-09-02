@@ -1,4 +1,6 @@
 using Afterlight.Combat;
+using Afterlight.Core;
+using Afterlight.Gameplay;
 using System.Linq;
 using NUnit.Framework;
 using UnityEditor;
@@ -203,6 +205,104 @@ namespace Afterlight.Tests.EditMode
         }
 
         [Test]
+        public void AllWeaponEffects_KeepAudibleMobileBandEnergy()
+        {
+            var scene = EditorSceneManager.OpenScene(
+                "Assets/_Project/Scenes/Gameplay.unity", OpenSceneMode.Single);
+            var feedback = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<CombatFeedbackEmitter>(true)).Single();
+            var data = new SerializedObject(feedback);
+            var clips = new[]
+            {
+                "_fireClip", "_impactClip", "_mineExplosionClip", "_arcBeamClip",
+                "_orbitHitClip", "_frostLaunchClip", "_frostImpactClip", "_frostVolleyClip",
+                "_frostBurstClip", "_deathShardLaunchClip", "_deathShardImpactClip",
+                "_lightningStrikeClip"
+            };
+            var volumes = new[]
+            {
+                "_fireVolume", "_impactVolume", "_mineExplosionVolume", "_arcVolume",
+                "_orbitHitVolume", "_frostLaunchVolume", "_frostImpactVolume", "_frostVolleyVolume",
+                "_frostBurstVolume", "_deathShardLaunchVolume", "_deathShardImpactVolume",
+                "_lightningStrikeVolume"
+            };
+
+            for (var index = 0; index < clips.Length; index++)
+            {
+                var clip = data.FindProperty(clips[index]).objectReferenceValue as AudioClip;
+                Assert.That(clip, Is.Not.Null, $"{clips[index]} 효과음이 누락됐습니다.");
+                var effectiveBandRms = CalculateBandRms(
+                    ReadMono(clip), clip.frequency, 250f, 8000f) *
+                    data.FindProperty(volumes[index]).floatValue;
+                Assert.That(effectiveBandRms, Is.GreaterThanOrEqualTo(0.018f),
+                    $"{clip.name}의 실효 중역 RMS {effectiveBandRms:F4}가 너무 낮아 " +
+                    "모바일 스피커에서 다른 전투음에 묻힙니다.");
+            }
+        }
+
+        [Test]
+        public void PersistentEventEffects_KeepAudibleMobileBandEnergy()
+        {
+            var scene = EditorSceneManager.OpenScene(
+                "Assets/_Project/Scenes/MainMenu.unity", OpenSceneMode.Single);
+            var controller = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<GameAudioController>(true)).Single();
+            var data = new SerializedObject(controller);
+            var clipProperties = new[]
+            {
+                "_victoryClip", "_defeatClip", "_levelUpClip", "_enemyDefeatedClip",
+                "_playerHitClip", "_experienceCollectedClip", "_healthCollectedClip", "_uiClickClip"
+            };
+            var playbackGains = new[] { 1f, 1f, 1f, 0.55f, 0.95f, 0.3f, 0.32f, 1f };
+            for (var index = 0; index < clipProperties.Length; index++)
+            {
+                var clip = data.FindProperty(clipProperties[index]).objectReferenceValue as AudioClip;
+                Assert.That(clip, Is.Not.Null, $"{clipProperties[index]} 이벤트 효과음이 누락됐습니다.");
+                var effectiveBandRms = CalculateBandRms(
+                    ReadMono(clip), clip.frequency, 250f, 8000f) * playbackGains[index];
+                Assert.That(effectiveBandRms, Is.GreaterThanOrEqualTo(0.018f),
+                    $"{clip.name}의 실효 중역 RMS {effectiveBandRms:F4}가 너무 낮아 " +
+                    "모바일 스피커에서 이벤트 피드백이 사라집니다.");
+            }
+        }
+
+        [Test]
+        public void WorstCaseEffectOverlap_IsContainedByMasterLimiter()
+        {
+            var scene = EditorSceneManager.OpenScene(
+                "Assets/_Project/Scenes/Gameplay.unity", OpenSceneMode.Single);
+            var feedback = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<CombatFeedbackEmitter>(true)).Single();
+            var data = new SerializedObject(feedback);
+            var clips = new[]
+            {
+                data.FindProperty("_lightningStrikeClip").objectReferenceValue as AudioClip,
+                data.FindProperty("_frostBurstClip").objectReferenceValue as AudioClip,
+                data.FindProperty("_arcBeamClip").objectReferenceValue as AudioClip,
+                data.FindProperty("_fireClip").objectReferenceValue as AudioClip,
+                data.FindProperty("_impactClip").objectReferenceValue as AudioClip
+            };
+            var gains = new[]
+            {
+                data.FindProperty("_lightningStrikeVolume").floatValue,
+                data.FindProperty("_frostBurstVolume").floatValue,
+                data.FindProperty("_arcVolume").floatValue,
+                data.FindProperty("_fireVolume").floatValue,
+                data.FindProperty("_impactVolume").floatValue
+            };
+            var worstCase = new float[44100];
+            for (var index = 0; index < clips.Length; index++)
+                MixAbsoluteUpperBound(worstCase, clips[index], gains[index], 44100);
+
+            var unlimitedPeak = worstCase.Max(value => Mathf.Abs(value));
+            Assert.That(unlimitedPeak, Is.GreaterThan(0.89f),
+                "동시 타격 상한 테스트가 실제 리미터 동작 구간을 만들지 못했습니다.");
+            MasterAudioLimiter.LimitBufferForTests(worstCase, 1, 0.89f);
+            Assert.That(worstCase.Max(value => Mathf.Abs(value)), Is.LessThanOrEqualTo(0.891f),
+                "낙뢰·빙결·아크·펄스가 동시에 겹칠 때 최종 출력이 상한을 넘습니다.");
+        }
+
+        [Test]
         public void UiClickStrong_HasMobileAudiblePeakAndBody()
         {
             var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(
@@ -214,6 +314,31 @@ namespace Afterlight.Tests.EditMode
             var rms = Mathf.Sqrt(samples.Sum(value => value * value) / samples.Length);
             Assert.That(peak, Is.GreaterThanOrEqualTo(0.85f), "UI 클릭음 피크가 너무 낮습니다.");
             Assert.That(rms, Is.GreaterThanOrEqualTo(0.14f), "UI 클릭음의 체감 에너지가 너무 낮습니다.");
+        }
+
+        [TestCase("MainMenu")]
+        [TestCase("Gameplay")]
+        public void SceneAudioListener_HasMasterPeakProtection(string sceneName)
+        {
+            var scene = EditorSceneManager.OpenScene(
+                $"Assets/_Project/Scenes/{sceneName}.unity", OpenSceneMode.Single);
+            var limiters = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<MasterAudioLimiter>(true)).ToArray();
+            Assert.That(limiters.Length, Is.EqualTo(1),
+                $"{sceneName}의 최종 출력 보호기는 AudioListener에 하나만 있어야 합니다.");
+            Assert.That(limiters[0].GetComponent<AudioListener>(), Is.Not.Null);
+            Assert.That(limiters[0].CeilingForTests, Is.EqualTo(0.89f).Within(0.001f));
+        }
+
+        [Test]
+        public void MasterAudioLimiter_ClampsStereoPeakWithoutChangingChannelRatio()
+        {
+            var samples = new[] { 1.5f, -1.2f, 0.6f, -0.3f };
+            MasterAudioLimiter.LimitBufferForTests(samples, 2, 0.89f);
+            Assert.That(samples.Max(value => Mathf.Abs(value)), Is.LessThanOrEqualTo(0.891f),
+                "최악의 동시 효과음 합산 피크가 최종 출력 상한을 넘습니다.");
+            Assert.That(samples[1] / samples[0], Is.EqualTo(-0.8f).Within(0.001f),
+                "리미터가 스테레오 좌우 비율을 바꾸면 안 됩니다.");
         }
 
         /// <summary>스테레오 클립도 채널 평균 모노로 바꿔 모바일 단일 스피커 조건에 가깝게 측정한다.</summary>
@@ -259,6 +384,23 @@ namespace Afterlight.Tests.EditMode
                 energy += lowPassed * lowPassed;
             }
             return Mathf.Sqrt((float)(energy / Mathf.Max(1, samples.Length)));
+        }
+
+        /// <summary>
+        /// 여러 효과음의 위상이 모두 같은 최악 조건을 만들기 위해 절댓값 파형을 목표 샘플레이트로 합산한다.
+        /// 실제 게임보다 보수적인 상한이므로 이 버퍼를 제한하면 정상 전투 조합도 안전하게 포함된다.
+        /// </summary>
+        private static void MixAbsoluteUpperBound(
+            float[] destination, AudioClip clip, float gain, int destinationRate)
+        {
+            Assert.That(clip, Is.Not.Null);
+            var source = ReadMono(clip);
+            for (var index = 0; index < destination.Length; index++)
+            {
+                var sourceIndex = Mathf.FloorToInt(index * clip.frequency / (float)destinationRate);
+                if (sourceIndex >= source.Length) break;
+                destination[index] += Mathf.Abs(source[sourceIndex]) * gain;
+            }
         }
     }
 }

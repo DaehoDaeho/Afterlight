@@ -833,6 +833,9 @@ MonoBehaviour:
   _musicBaseVolume: 0.65
   _effectsBaseVolume: 1
   _uiClickVolumeScale: 1
+  _signatureDuckMultiplier: 0.64
+  _duckAttackDuration: 0.025
+  _duckReleaseDuration: 0.24
 --- !u!82 &66908807
 AudioSource:
   m_ObjectHideFlags: 0
@@ -25353,6 +25356,7 @@ GameObject:
   - component: {fileID: 1031068787}
   - component: {fileID: 1031068786}
   - component: {fileID: 1031068789}
+  - component: {fileID: 1031068790}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -25451,6 +25455,20 @@ AudioListener:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1031068785}
   m_Enabled: 1
+--- !u!114 &1031068790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1031068785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c563436b5acdeb64985b8c3120d24674, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Afterlight.Core::Afterlight.Core.MasterAudioLimiter
+  _ceiling: 0.89
+  _releaseDuration: 0.08
 --- !u!1 &1053969318
 GameObject:
   m_ObjectHideFlags: 0
@@ -27979,6 +27997,7 @@ GameObject:
   - component: {fileID: 1334399619}
   - component: {fileID: 1334399618}
   - component: {fileID: 1334399617}
+  - component: {fileID: 1334399622}
   m_Layer: 0
   m_Name: CombatFeedback
   m_TagString: Untagged
@@ -27999,29 +28018,32 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Afterlight.Combat::Afterlight.Combat.CombatFeedbackEmitter
   _fireClip: {fileID: 8300000, guid: ef919a8452426f44f93ce05465a70c48, type: 3}
-  _impactClip: {fileID: 8300000, guid: 6e648da0cfb036148862c54209d5964b, type: 3}
-  _mineExplosionClip: {fileID: 8300000, guid: 73034db96dcc8ab4fa8e910c95c2637a, type: 3}
+  _impactClip: {fileID: 8300000, guid: 95fec3a810e16cc4ba67a38619d455de, type: 3}
+  _mineExplosionClip: {fileID: 8300000, guid: d4c06f72b6d06dd40abc14c68e8f23a9, type: 3}
   _arcBeamClip: {fileID: 8300000, guid: 853c7e4005865234cba94f22612caf6c, type: 3}
   _orbitHitClip: {fileID: 8300000, guid: 776d51dd6090e8e41a000b3840685e54, type: 3}
   _frostLaunchClip: {fileID: 8300000, guid: a071545d31fd7c94bb5aa0397955eed5, type: 3}
-  _frostImpactClip: {fileID: 8300000, guid: a98ed5b0edf291c4ab95fe67eb10687a, type: 3}
+  _frostImpactClip: {fileID: 8300000, guid: 9136bd5d142d73f49bc8c76a2d6279ad, type: 3}
   _frostVolleyClip: {fileID: 8300000, guid: 83ffab6c12c14ed4e98b8daea36efa09, type: 3}
   _frostBurstClip: {fileID: 8300000, guid: af6afb3005cb94f49b196617f47f073b, type: 3}
   _deathShardLaunchClip: {fileID: 8300000, guid: c1f59d6ce160f8849bed6d54e9dbdf8a, type: 3}
-  _deathShardImpactClip: {fileID: 8300000, guid: 4bf16e84ebfed7b419d2a1a47f7b9b20, type: 3}
+  _deathShardImpactClip: {fileID: 8300000, guid: e75960b575757f0438db79ba00809ab2, type: 3}
   _lightningStrikeClip: {fileID: 8300000, guid: 1d85a87fabbaccf4683f81633cd45f9c, type: 3}
+  _signatureAudioSource: {fileID: 1334399620}
+  _repeatAudioSource: {fileID: 1334399622}
   _fireVolume: 0.65
-  _impactVolume: 0.75
-  _mineExplosionVolume: 0.42
+  _impactVolume: 0.48
+  _mineExplosionVolume: 0.34
   _frostLaunchVolume: 0.38
-  _frostImpactVolume: 0.24
+  _frostImpactVolume: 0.32
   _frostVolleyVolume: 0.48
   _frostBurstVolume: 0.92
   _arcVolume: 0.52
   _orbitHitVolume: 0.32
   _deathShardLaunchVolume: 0.46
-  _deathShardImpactVolume: 0.3
+  _deathShardImpactVolume: 0.26
   _lightningStrikeVolume: 0.86
+  _impactSoundInterval: 0.055
   _impactParticleCount: 8
   _mineFlashParticles: {fileID: 156868303}
   _mineSparkParticles: {fileID: 595422864}
@@ -32848,7 +32870,7 @@ AudioSource:
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 36
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -32944,6 +32966,103 @@ Transform:
   - {fileID: 613074825}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &1334399622
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1334399616}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -7850279529176348561, guid: 9308d908ca5034a46bed11471871885f, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 184
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1343367495
 GameObject:
   m_ObjectHideFlags: 0

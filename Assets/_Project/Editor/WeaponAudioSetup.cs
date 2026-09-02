@@ -2,6 +2,7 @@ using System;
 using System.IO;
 using System.Linq;
 using Afterlight.Combat;
+using Afterlight.Core;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -27,6 +28,14 @@ namespace Afterlight.Editor
             "Assets/_Project/Audio/Sfx/External/IceArrowLayers_CC0/StickReverseWhooshes_Sadiquecat_CC0.mp3";
         private const string FrostAirSourcePath =
             "Assets/_Project/Audio/Sfx/External/IceArrowLayers_CC0/SoftSwishAirRelease_mbezzola_CC0.mp3";
+        private const string PulseImpactSourcePath =
+            "Assets/ThirdParty/Kenney_SciFi_Sounds/Audio/impactMetal_000.ogg";
+        private const string MineExplosionSourcePath =
+            "Assets/ThirdParty/Kenney_SciFi_Sounds/Audio/explosionCrunch_002.ogg";
+        private const string FrostImpactSourcePath =
+            "Assets/_Project/Audio/Sfx/External/IceShatters_CC0/LedasLuzta5.ogg";
+        private const string DeathShardImpactSourcePath =
+            "Assets/_Project/Audio/Sfx/External/IceShatters_CC0/LedasLuzta33.ogg";
         private const string ScenePath = "Assets/_Project/Scenes/Gameplay.unity";
 
         [MenuItem("Afterlight/Audio/Generate Weapon SFX")]
@@ -35,11 +44,8 @@ namespace Afterlight.Editor
             Directory.CreateDirectory(AudioFolder);
             Write("ArcBeam", 0.58f, ArcBeam);
             Write("OrbitSlice", 0.16f, OrbitSlice);
-            Write("MineBlast", 0.62f, MineBlast);
             Write("FrostLaunch", 0.52f, FrostLaunch);
-            Write("FrostImpact", 0.15f, FrostImpact);
             Write("DeathShardLaunch", 0.26f, DeathShardLaunch);
-            Write("DeathShardImpact", 0.13f, DeathShardImpact);
             Write("UiClickStrong", 0.13f, UiClickStrong);
             AssetDatabase.Refresh();
             WriteFrostEffectsFromCc0Sources();
@@ -60,21 +66,35 @@ namespace Afterlight.Editor
             data.FindProperty("_repeatAudioSource").objectReferenceValue = repeatSource;
             Assign(data, "_arcBeamClip", "ArcBeam");
             Assign(data, "_orbitHitClip", "OrbitSlice");
-            Assign(data, "_mineExplosionClip", "MineBlast");
+            AssignAsset(data, "_impactClip", PulseImpactSourcePath);
+            AssignAsset(data, "_mineExplosionClip", MineExplosionSourcePath);
             Assign(data, "_frostLaunchClip", "FrostLaunch");
-            Assign(data, "_frostImpactClip", "FrostImpact");
+            AssignAsset(data, "_frostImpactClip", FrostImpactSourcePath);
             Assign(data, "_frostVolleyClip", "FrostVolley");
             Assign(data, "_frostBurstClip", "FrostBurst");
             Assign(data, "_deathShardLaunchClip", "DeathShardLaunch");
-            Assign(data, "_deathShardImpactClip", "DeathShardImpact");
+            AssignAsset(data, "_deathShardImpactClip", DeathShardImpactSourcePath);
             Assign(data, "_lightningStrikeClip", "LightningStrike");
             SetVolume(data, "_frostBurstVolume", 0.92f);
             SetVolume(data, "_frostVolleyVolume", 0.48f);
             SetVolume(data, "_lightningStrikeVolume", 0.86f);
+            SetVolume(data, "_impactVolume", 0.48f);
+            SetVolume(data, "_mineExplosionVolume", 0.34f);
+            SetVolume(data, "_frostImpactVolume", 0.32f);
+            SetVolume(data, "_deathShardImpactVolume", 0.26f);
             data.FindProperty("_impactSoundInterval").floatValue = 0.055f;
             data.ApplyModifiedPropertiesWithoutUndo();
+            EnsureMasterLimiter(scene);
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene);
+
+            // 메뉴에서 프로젝트를 직접 실행해도 최종 출력 보호가 동일하게 동작해야 한다.
+            var menuScene = EditorSceneManager.OpenScene(
+                "Assets/_Project/Scenes/MainMenu.unity", OpenSceneMode.Single);
+            EnsureMasterLimiter(menuScene);
+            EditorSceneManager.MarkSceneDirty(menuScene);
+            EditorSceneManager.SaveScene(menuScene);
+            EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             AssetDatabase.SaveAssets();
             Debug.Log("AFTERLIGHT_WEAPON_AUDIO_OK: dedicated weapon clips generated and assigned.");
         }
@@ -82,6 +102,15 @@ namespace Afterlight.Editor
         private static void Assign(SerializedObject data, string property, string file) =>
             data.FindProperty(property).objectReferenceValue =
                 AssetDatabase.LoadAssetAtPath<AudioClip>($"{AudioFolder}/{file}.wav");
+
+        /// <summary>검증된 무료 원본을 직접 연결해 불필요한 재합성 없이 본래의 질감을 보존한다.</summary>
+        private static void AssignAsset(SerializedObject data, string property, string assetPath)
+        {
+            var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(assetPath);
+            if (clip == null)
+                throw new InvalidOperationException($"Required audio asset is missing: {assetPath}");
+            data.FindProperty(property).objectReferenceValue = clip;
+        }
 
         /// <summary>씬에 남아 있는 과거 음량 오버라이드를 의도한 믹싱 값으로 갱신한다.</summary>
         private static void SetVolume(SerializedObject data, string property, float value) =>
@@ -101,6 +130,25 @@ namespace Afterlight.Editor
             source.pitch = 1f;
             source.priority = priority;
             source.outputAudioMixerGroup = group;
+        }
+
+        /// <summary>
+        /// 씬의 유일한 AudioListener에 최종 피크 보호기를 사전 배치한다.
+        /// Resources.Load나 런타임 검색에 의존하지 않고 빌드된 씬 직렬화 상태를 그대로 사용한다.
+        /// </summary>
+        private static void EnsureMasterLimiter(Scene scene)
+        {
+            var listeners = scene.GetRootGameObjects()
+                .SelectMany(root => root.GetComponentsInChildren<AudioListener>(true)).ToArray();
+            if (listeners.Length != 1)
+                throw new InvalidOperationException(
+                    $"Scene {scene.name} must contain exactly one AudioListener, found {listeners.Length}.");
+            var limiter = listeners[0].GetComponent<MasterAudioLimiter>() ??
+                          listeners[0].gameObject.AddComponent<MasterAudioLimiter>();
+            var limiterData = new SerializedObject(limiter);
+            limiterData.FindProperty("_ceiling").floatValue = 0.89f;
+            limiterData.FindProperty("_releaseDuration").floatValue = 0.08f;
+            limiterData.ApplyModifiedPropertiesWithoutUndo();
         }
 
         private static void Write(string name, float duration, Func<float, int, float> generator)
